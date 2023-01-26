@@ -1,0 +1,43 @@
+rubric_association:
+  # must be "Assignment in order to see on Canvas"
+  association_type: "Assignment"
+  # must have a valid assignment id
+  # does not matter which assignment within a course
+  # it must have one
+  # it will not automatically associate with that assignment
+  "association_id": 529
+rubric:
+  title: "FROM YAML"
+  criteria:
+    "1":
+      description: "A description"
+      ratings:
+        "1":
+          description: "Full markz"
+          long_description: "U are awesome"
+          points: 10
+        "2":
+          description: "halfsies"
+          long_description: "U are half awesome"
+          points: 10
+        "3":
+          description: "no points for u"
+          long_description: "U are not awesome"
+          # must be decimal or else it will be null
+          points: 0.0
+    "2":
+      description: "A second description"
+      ratings:
+        "1":
+          description: "Full markz 2"
+          long_description: "U are awesome"
+          points: 10
+        "2":
+          description: "halfsies 2"
+          long_description: "U are half awesome"
+          points: 10
+        "3":
+          description: "no points for u 2"
+          long_description: "U are not awesome"
+          # must be decimal or else it will be null
+          points: 0.0

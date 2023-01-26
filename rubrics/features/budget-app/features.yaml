@@ -1,0 +1,250 @@
+rubric_association:
+  # must be "Assignment in order to see on Canvas"
+  association_type: "Assignment"
+  # must have a valid assignment id
+  # does not matter which assignment within a course
+  # it must have one
+  # it will not automatically associate with that assignment
+  "association_id": 529
+rubric:
+  title: "Budget App Complete API TEST"
+  criteria:
+  ########### Features ###########
+    "1":
+      description: Navigation & Navigation Bar
+      long_description: The Nav bar allows user to navigate to the Index and New pages.
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "2":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "3":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "4":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "5":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "6":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "7":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "8":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "9":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+    "10":
+      description: "A second description"
+     ratings:
+        "1":
+          description: "Feature implemented"
+          long_description: "The features is present and works as expected."
+          points: 6.25
+        "2":
+          description: "Feature in progress of being completed."
+          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.25
+        "3":
+          description: "Feature Not Implemented"
+          long_description: ""The feature, does not exist or cannot be found or used.""
+          # must be decimal or else it will be null
+          points: 0.0
+#####################################
+
+############## Fundamentals of Coding
+    "11":
+      description: "A description"
+      long_description: "longer description"
+      ratings:
+        "1":
+          long_description: ""
+          points: 5
+        "2":
+          long_description: ""
+          points: 5
+        "3":
+          long_description: ""
+          points: 5
+        "4":
+          long_description: ""
+          points: 5
+
+#####################################
+
+############## Version Control ######
+#####################################
+    "12":
+      description: "A description"
+      long_description: "longer description"
+      ratings:
+        "1":
+          long_description: ""
+          points: 5
+        "2":
+          long_description: ""
+          points: 5
+        "3":
+          long_description: ""
+          points: 5
+        "4":
+          long_description: ""
+          points: 5
+############## Interface Functionality
+#####################################
+    "13":
+      description: "A description"
+      long_description: "longer description"
+      ratings:
+        "1":
+          long_description: ""
+          points: 5
+        "2":
+          long_description: ""
+          points: 5
+        "3":
+          long_description: ""
+          points: 5
+        "4":
+          long_description: ""
+          points: 5
+############## Interface Design #####
+
+    "14":
+      description: "A description"
+      long_description: "longer description"
+      ratings:
+        "1":
+          long_description: ""
+          points: 5
+        "2":
+          long_description: ""
+          points: 5
+        "3":
+          long_description: ""
+          points: 5
+        "4":
+          long_description: ""
+          points: 5
+
+#####################################
