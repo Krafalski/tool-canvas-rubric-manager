@@ -1,0 +1,24 @@
+"1":
+  description: "Stretch Goals"
+  long_description: "longer description"
+  ratings:
+    "1":
+      description: "Exemplary"
+      # long_description: "Best practices throughout the app."
+      points: 10
+    "2":
+      description: "Proficient"
+      # long_description: "A mix of best practices and mostly good coding."
+      points: 7.5
+    "3":
+      description: "Developing"
+      # long_description: "Limited best practices, with some poor practices."
+      points: 5
+    "4":
+      description: "Novice"
+      # long_description: "Inconsistent code quality that is hard to understand."
+      points: 2.5
+    "5":
+      description: "No Effort"
+      # long_description: "Inconsistent code quality that is hard to understand."
+      points: 0.0

@@ -1,0 +1,20 @@
+"1":
+  description: "Version Control History"
+  # long_description: "longer description"
+  ratings:
+    "1":
+      description: "Exemplary"
+      long_description: "Commits per feature, well-described."
+      points: 3
+    "2":
+      description: "Proficient"
+      long_description: "Approximately two commits per day, well-described."
+      points: 2
+    "3":
+      description: "Developing"
+      long_description: "Approximately one commit per day, vaguely-described."
+      points: 1
+    "4":
+      description: "Novice"
+      long_description: "Less than one commit per day, poorly-described."
+      points: 0

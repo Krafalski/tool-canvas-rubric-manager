@@ -1,0 +1,20 @@
+"1":
+  description: "Interface Design"
+  # long_description: "longer description"
+  ratings:
+    "1":
+      description: "Exemplary"
+      long_description: "Complete, professional quality, polished, with memorable flourishes."
+      points: 3
+    "2":
+      description: "Proficient"
+      long_description: "Polished with sensible designs."
+      points: 2
+    "3":
+      description: "Developing"
+      long_description: "Some parts of the app are unstyled or behave strangely on resize."
+      points: 1
+    "4":
+      description: "Novice"
+      long_description: "Inconsistent or incomplete styling throughout the app."
+      points: 0

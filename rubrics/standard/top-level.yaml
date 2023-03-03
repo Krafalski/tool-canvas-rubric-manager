@@ -1,0 +1,11 @@
+rubric_association:
+  # must be "Assignment in order to see on Canvas"
+  association_type: "Assignment"
+  # must have a valid assignment id
+  # does not matter which assignment within a course
+  # it must have one
+  # it will not automatically associate with that assignment
+  "association_id": 529
+rubric:
+  title: "Budget App Complete API TEST"
+  criteria:
