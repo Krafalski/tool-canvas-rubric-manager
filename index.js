@@ -19,9 +19,9 @@ const projectPath = "skill-sharpening";
 const rubricTitle = "Skill Sharpening Project ????";
 
 // All the components that should go into the particular rubric
-const projectRubricComponents = await getRubricData(
-  `./rubrics/projects/${projectPath}/rubric-components.yaml`
-);
+// const projectRubricComponents = await getRubricData(
+//   `./rubrics/projects/${projectPath}/rubric-components.yaml`
+// );
 
 // Each project will have features
 const projectFeatures = await getRubricData(
@@ -39,6 +39,12 @@ const projectFeatures = await getRubricData(
 // const versionControlHistory = await getRubricData(
 //   `./rubrics/standard/version-control-history.yaml`
 // );
+
+// // Mastery, the second - version control
+const groupTest = await getRubricData(
+  `./rubrics/standard/group-one-on-one.yaml`
+);
+console.log(await groupTest);
 
 // Checking for human error with weighing different components
 function checkSumComponents(rubricComponents, correctSum = 100) {
@@ -99,11 +105,13 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
   // convert to object with number keys
   rubric.rubric.criteria = arrayToObject(rows);
   // this will be passed to the fetch request
-  console.log("***********ACTUAL**********");
+  // console.log("***********ACTUAL**********");
   console.log(util.inspect(rubric, false, null, true /* enable colors */));
-  console.log("***********ACTUAL**********");
+  // console.log("***********ACTUAL**********");
   // console.log(rubric);
-  postRubricToCanvas(rubric, courseID);
+
+  // wrong place put this elsewhere
+  // postRubricToCanvas(rubric, courseID);
   return rubric;
 }
 
@@ -217,9 +225,9 @@ const test = {
     association_id: 529,
   },
 };
-console.log("***********EXPECTED**********");
-console.log(util.inspect(test, false, null, true /* enable colors */));
-console.log("***********EXPECTED**********");
+// console.log("***********EXPECTED**********");
+// console.log(util.inspect(test, false, null, true /* enable colors */));
+// console.log("***********EXPECTED**********");
 // console.log(test);
 // postRubricToCanvas(test, 23);
 

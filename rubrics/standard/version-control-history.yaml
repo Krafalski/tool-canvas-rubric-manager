@@ -1,20 +1,20 @@
-"1":
-  description: "Version Control History"
-  # long_description: "longer description"
-  ratings:
-    "1":
-      description: "Exemplary"
-      long_description: "Commits per feature, well-described."
-      points: 3
-    "2":
-      description: "Proficient"
-      long_description: "Approximately two commits per day, well-described."
-      points: 2
-    "3":
-      description: "Developing"
-      long_description: "Approximately one commit per day, vaguely-described."
-      points: 1
-    "4":
-      description: "Novice"
-      long_description: "Less than one commit per day, poorly-described."
-      points: 0
+criteria:
+  - description: "Version Control History"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "Best practices"
+    weight: 100
+  - description: "Proficient"
+    long_description: "A mix of best practices and mostly good stuff."
+    weight: 75
+  - description: "Developing"
+    long_description: "Limited best practices, with some poor practices."
+    weight: 50
+  - description: "Novice"
+    long_description: "Inconsistent quality that is hard to understand."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0
