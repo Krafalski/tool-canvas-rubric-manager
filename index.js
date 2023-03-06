@@ -7,10 +7,61 @@ const { BASE_URL } = process.env;
 const { CANVAS_AUTH_TOKEN } = process.env;
 const { GITHUB_AUTH_TOKEN } = process.env;
 const courseID = 23;
-const associationID = 529;
+const associationID = 838;
 
-const test = await getRubricData("./rubrics/features/budget-app/features.yaml");
+// const test = await getRubricData("./rubrics/features/budget-app/features.yaml");
+// console.log(test);
 
+const test = {
+  rubric: {
+    title: "EXTRA FIELDS TEST",
+    criteria: {
+      1: {
+        description: "Criterion 1",
+        weight: null,
+        ratings: {
+          1: {
+            description: "Full credit",
+            points: 1.0,
+          },
+          2: {
+            description: "No credit",
+            points: 0.0,
+            weight: null,
+          },
+        },
+      },
+      2: {
+        description: "Full credit",
+        points: 1.0,
+        long_description:
+          "lots of words and words and words and words and works",
+        ratings: {
+          1: {
+            description: "Feature implemented",
+            long_description: "The features is present and works as intended.",
+            points: 6.25,
+          },
+          2: {
+            description: "Feature in progress of being completed",
+            long_description:
+              "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application.",
+            points: 3.25,
+          },
+          3: {
+            description: "Feature Not Implemented",
+            long_description: "The feature cannot be found or used.",
+            points: 0.0,
+          },
+        },
+      },
+    },
+  },
+  rubric_association: {
+    association_type: "Assignment",
+    association_id: 529,
+  },
+};
 fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
   method: "POST",
   body: JSON.stringify(test),
@@ -19,5 +70,5 @@ fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
     Authorization: `Bearer ${CANVAS_AUTH_TOKEN}`,
   },
 })
-  .then((response) => console.log(response[1].status))
+  .then((response) => console.log(response, response.body))
   .catch((error) => console.error("ERROR!!!!", error));
