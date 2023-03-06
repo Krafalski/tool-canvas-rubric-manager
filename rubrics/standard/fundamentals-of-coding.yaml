@@ -1,19 +1,22 @@
-"1":
-  description: "Fundamentals of Coding"
-  ratings:
-    "1":
-      description: "Exemplary"
-      long_description: "Best practices throughout the app."
-      points: 3
-    "2":
-      description: "Proficient"
-      long_description: "A mix of best practices and mostly good coding."
-      points: 2
-    "3":
-      description: "Developing"
-      long_description: "Limited best practices, with some poor practices."
-      points: 1
-    "4":
-      description: "Novice"
-      long_description: "Inconsistent code quality that is hard to understand."
-      points: 0
+criteria:
+  description: Fundamentals of Coding
+  long_description: Best Practices Mastery
+  weight: 50 # leave blank/ability to override
+  criterion_use_range: false
+ratings:
+- description: "Exemplary"
+  long_description: "Best practices throughout the app."
+  weight: 100
+- description: "Proficient"
+  long_description: "A mix of best practices and mostly good coding."
+  weight: 75
+- description: "Developing"
+  long_description: "Limited best practices, with some poor practices."
+  weight: 50
+-  description: "Novice"
+  long_description: "Inconsistent code quality that is hard to understand."
+  weight: 25
+-  description: "Missing"
+  long_description: null
+  weight: 0
+

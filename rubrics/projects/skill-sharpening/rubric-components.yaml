@@ -1,17 +1,10 @@
-rubric-components:
-  point-allocations:
-    features: 50
-    fundamentalsOfCoding: 50
-    versionControl: 0
-    oneOnOne: 0
-    groupPresentation: 0
-    interfaceDesign: 0
-    interfaceFunctionality: 0
-    presentation: 0
-    stretchGoals: 0
-    codeTalk: 0
-  components:
-    - features:
-      name: Features,
-    - fundamentalsOfCoding:
-      name: Fundamentals of Coding,
+features: 50
+fundamentalsOfCoding: 50
+versionControl: 0
+oneOnOne: 0
+groupPresentation: 0
+interfaceDesign: 0
+interfaceFunctionality: 0
+presentation: 0
+stretchGoals: 0
+codeTalk: 0

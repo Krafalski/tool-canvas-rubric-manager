@@ -1,19 +1,37 @@
-features:
-  - featureNumber: 1
-    description: "Functions"
+criteria:
+  - description: "Functions"
     long_description: null
-  - featureNumber: 2
-    description: "Data Types"
+    weight: null
+    criterion_use_range: false
+  - description: "Data Types"
     long_description: null
-  - featureNumber: 3
-    description: "Control Flow"
+    weight: null
+    criterion_use_range: false
+  - description: "Control Flow"
     long_description: null
-  - featureNumber: 4
-    description: "Arrays"
+    weight: null
+    criterion_use_range: false
+  - description: "Arrays"
     long_description: null
-  - featureNumber: 5
-    description: "Loops"
+    weight: null
+    criterion_use_range: false
+  - description: "Loops"
     long_description: null
-  - featureNumber: 6
-    description: "Even More Loops"
+    weight: null
+    criterion_use_range: false
+  - description: "Even More Loops"
     long_description: null
+    weight: null
+    criterion_use_range: false
+ratings:
+  - description: "Feature implemented"
+    long_description: "The features is present and works as expected."
+    criterion_use_range: false
+    weight: 100
+  - description: "Feature in progress of being completed."
+    long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application."
+    weight: 50
+  - description: "Feature Not Implemented"
+    long_description: "The feature, does not exist or cannot be found or used."
+    # must be decimal or else it will be null
+    weight: 0.0

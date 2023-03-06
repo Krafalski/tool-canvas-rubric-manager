@@ -13,72 +13,63 @@ const { GITHUB_AUTH_TOKEN } = process.env;
 const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
-// This should come from an array that is somewhere in this project
+// This should match the path location of the project rubric details inside this project
 const projectPath = "skill-sharpening";
 // The name of the rubric that will appear in Canvas
 const rubricTitle = "Skill Sharpening Project";
-
-// Put this data into `rubric components per project`
-// const pointAllocations = {
-//   features: 50,
-//   mastery: 50,
-//   versionControl: 0,
-//   oneOnOne: 0,
-//   groupPresentation: 0,
-//   interfaceDesign: 0,
-//   interfaceFunctionality: 0,
-//   presentation: 0,
-//   stretchGoals: 0,
-//   codeTalk: 0,
-// };
 
 // All the components that should go into the particular rubric
 const projectRubricComponents = await getRubricData(
   `./rubrics/projects/${projectPath}/rubric-components.yaml`
 );
 
-// This is the features section
-const featuresDetails = await getRubricData(
+// Each project will have features
+const projectFeatures = await getRubricData(
   `./rubrics/projects/${projectPath}/features.yaml`
 );
+// console.log(projectFeatures);
 
-const featuresRatingsDescriptions = await getRubricData(
-  `./rubrics/projects/${projectPath}/features-criteria.yaml`
-);
+// Each remaining project will have some combination of the following:
+// // Mastery, the first - coding
+// const fundamentalsOfCoding = await getRubricData(
+//   `./rubrics/standard/fundamentals-of-coding.yaml`
+// );
 
-// This is the details and points breakdown for the features
-const featureCriteria = await getRubricData(
-  `./rubrics/projects/${projectPath}/features-criteria.yaml`
-);
+// // Mastery, the second - version control
+// const versionControlHistory = await getRubricData(
+//   `./rubrics/standard/version-control-history.yaml`
+// );
 
-// Mastery, the first - coding
-const fundamentalsOfCoding = await getRubricData(
-  `./rubrics/standard/fundamentals-of-coding.yaml`
-);
+// Checking for human error with weighing different components
+function checkSumComponents(rubricComponents, correctSum = 100) {
+  let rubricComponentsSections = Object.keys(projectRubricComponents);
 
-// Mastery, the second - version control
-const versionControlHistory = await getRubricData(
-  `./rubrics/standard/version-control-history.yaml`
-);
-
-// console.log(projectRubricComponents);
-
-function checkSum({ "rubric-components": rubricComponents, correctSum = 100 }) {
-  let rubricComponentsSections = Object.keys(
-    rubricComponents["point-allocations"]
-  );
-  let sum = rubricComponentsSections.reduce((accumulator, currentValue) => {
-    return rubricComponents["point-allocations"][currentValue] + accumulator;
+  let sum = rubricComponentsSections.reduce((accumulator, currentKey) => {
+    return rubricComponents[currentKey] + accumulator;
   }, 0);
   if (sum === correctSum) {
     return true;
   } else {
     console.log(`Sum does not add up to ${correctSum}, it adds up to ${sum}`);
+    return false;
   }
 }
 
-const goodSum = checkSum(projectRubricComponents);
+function checkSumWeights(criteria, correctSum = 100) {
+  const sum = criteria.reduce((accumulator, criterion) => {
+    return criterion.weight + accumulator;
+  }, 0);
+  if (sum === correctSum) {
+    return true;
+  } else {
+    console.log(`Sum does not add up to ${correctSum}, it adds up to ${sum}`);
+    return false;
+  }
+}
 
+// get a value of true/false for
+const goodSum = checkSumComponents(projectRubricComponents);
+// top level function to create Canvas Rubric Object
 function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
   // This is the correct shape that Canvas is expecting
   const rubric = {
@@ -96,58 +87,158 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
       criteria: {},
     },
   };
-  let rubricComponentsSections = Object.keys(
-    rubricComponents["point-allocations"]
-  );
-  rubricComponentsSections = rubricComponentsSections.filter((component) => {
-    return rubricComponents["point-allocations"][component] > 0;
-  });
 
   // All will have features, start there
-  const { features } = featuresDetails;
-  const perFeaturePoints = (
-    rubricComponents["point-allocations"]["features"] / features.length
-  ).toFixed(2);
 
-  for (let i = 0; i < features.length; i++) {
-    rubric.rubric.criteria[features[i].featureNumber] = {};
-    const row = rubric.rubric.criteria[features[i].featureNumber];
+  // rubric = rowBuilder(rubric, features);
+  // TODO THIS 100 needs to come from the point allocations thing
+  const rows = rowBuilder(projectFeatures, 100);
 
-    row.points = perFeaturePoints;
-    row.description = features[i].description;
-    row.long_description = features[i].long_description;
-    row.criterion_use_range = false;
-    row.ratings = [];
-    for (let j = 0; j < featuresRatingsDescriptions.ratings.length; j++) {
-      row.ratings.push(featuresRatingsDescriptions.ratings[j]);
-      featuresRatingsDescriptions.ratings[j].points = (
-        (perFeaturePoints * featuresRatingsDescriptions.ratings[j].weight) /
-        100
-      ).toFixed(3);
+  // keep making more rows and pushing criteria with the other features and weights
+
+  // convert to object with number keys
+  rubric.rubric.criteria = arrayToObject(rows);
+  // this will be passed to the fetch request
+
+  // postRubricToCanvas(rubric, courseID);
+  return rubric;
+}
+
+// Will be run several times, cannot be opinionated on numbered key
+function rowBuilder(
+  { criteria, ratings },
+  totalPoints = 100,
+  criterionUsageRange = false
+) {
+  const criterionObject = {};
+
+  // determine criteria points
+  // assume all criteria in this group are weighed equally
+  let totalPointsPerCriteria = 0;
+  if (!criteria.every((criterion) => !criterion.weight)) {
+    console.log("the weight values are not all null");
+    // check to make sure all values are numbers/not null
+    if (criteria.every((criterion) => !isNaN(criterion.weight))) {
+      console.log("All weights must have a numeric value");
+      console.log("try again");
     }
+    if (checkSumWeights(criteria)) {
+      console.log("allocate points accordingly");
+      // write some logic here to allocate the weights of each criteria within the set differently
+    }
+  } else {
+    totalPointsPerCriteria = (totalPoints / criteria.length).toFixed(2);
   }
 
-  function rowBuilder() {
-    // split above functionality and put it in here
+  const criteriaRowWithPointAllocations = criteria.map((criterion) => {
+    criterion.points = totalPointsPerCriteria; // default, else multiply by weight
+    const ratingsWithPoints = ratings.map((rating) => {
+      rating.points = ((totalPointsPerCriteria * rating.weight) / 100).toFixed(
+        3
+      );
+      return rating;
+    });
+    criterion.ratings = ratingsWithPoints;
+    return criterion;
+  });
+
+  return criteriaRowWithPointAllocations;
+}
+
+// data from rowBuilder
+// second to last step before sending post request to Canvas
+function arrayToObject(arrayOfRowObjects) {
+  const criteriaObj = {};
+  for (let i = 1; i <= arrayOfRowObjects.length; i++) {
+    criteriaObj[i] = arrayOfRowObjects[i - 1];
   }
 
-  console.log(
-    util.inspect(rubric.rubric, false, null, true /* enable colors */)
-  );
+  return criteriaObj;
+  // Create a new key, starting at 1
+  // puts inside description, long description, points, criterion use range, ratings
 }
 
 if (goodSum) {
-  const rubric = await assembleRubric(rubricTitle, projectRubricComponents);
+  const rubric = await assembleRubric(rubricTitle, projectFeatures);
+  // temp
+  // enter 100, but otherwise this value would come from the components thing
 }
 
-// Make new rubric on Canvas
-// fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
-//   method: "POST",
-//   body: JSON.stringify(groupWPresentation),
-//   headers: {
-//     "Content-Type": "application/json",
-//     Authorization: `Bearer ${CANVAS_AUTH_TOKEN}`,
-//   },
-// })
-//   .then((response) => console.log(response))
-//   .catch((error) => console.error("ERROR!!!!", error));
+const test = {
+  rubric_association: {
+    association_type: "Course",
+    association_id: 529,
+  },
+  rubric: {
+    title: "NEW TEST",
+    criteria: {
+      1: {
+        description: "Navigation & Navigation Bar",
+        long_description:
+          "The Nav bar allows me to navigate to the Index and New pages.",
+        points: 6.25,
+        criterion_use_range: false,
+        ratings: [
+          {
+            description: "Feature implemented",
+            long_description: "The features is present and works as intended.",
+            points: 6.25,
+          },
+          {
+            description: "Feature in progress of being completed",
+            long_description:
+              "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application.",
+            points: 3.25,
+          },
+          {
+            description: "Feature Not Implemented",
+            long_description: "The feature cannot be found or used.",
+            points: 0.0,
+          },
+        ],
+      },
+      2: {
+        description: "Index Page",
+        long_description:
+          "I can see a list of income and expenditures with the date, the transaction name and the amount on the Index page.",
+        points: 6.25,
+        criterion_use_range: false,
+        ratings: [
+          {
+            description: "Feature implemented",
+            long_description: "The features is present and works as intended.",
+            points: 6.25,
+          },
+          {
+            description: "Feature in progress of being completed",
+            long_description:
+              "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application.",
+            points: 3.25,
+          },
+          {
+            description: "Feature Not Implemented",
+            long_description: "The feature cannot be found or used.",
+            points: 0.0,
+          },
+        ],
+      },
+    },
+  },
+};
+
+postRubricToCanvas(test, 23);
+
+function postRubricToCanvas(rubric, courseID) {
+  // Make new rubric on Canvas
+  console.log(util.inspect(rubric, false, null, true /* enable colors */));
+  fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
+    method: "POST",
+    body: JSON.stringify(rubric),
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${CANVAS_AUTH_TOKEN}`,
+    },
+  })
+    .then((response) => console.log(response))
+    .catch((error) => console.error("ERROR!!!!", error));
+}
