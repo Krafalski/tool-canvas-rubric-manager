@@ -1,26 +1,26 @@
 criteria:
   - description: "Functions"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
   - description: "Data Types"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
   - description: "Control Flow"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
   - description: "Arrays"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
   - description: "Loops"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
   - description: "Even More Loops"
-    long_description: null
+    long_description: ""
     weight: null
     criterion_use_range: false
 ratings:

@@ -16,7 +16,7 @@ const associationID = 529;
 // This should match the path location of the project rubric details inside this project
 const projectPath = "skill-sharpening";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Skill Sharpening Project";
+const rubricTitle = "Skill Sharpening Project ????";
 
 // All the components that should go into the particular rubric
 const projectRubricComponents = await getRubricData(
@@ -75,7 +75,7 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
   const rubric = {
     rubric_association: {
       // must be course, do not edit
-      association_type: "Course",
+      association_type: "Assignment",
       // comes from entry above
       association_id: associationID,
     },
@@ -99,8 +99,11 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
   // convert to object with number keys
   rubric.rubric.criteria = arrayToObject(rows);
   // this will be passed to the fetch request
-
-  // postRubricToCanvas(rubric, courseID);
+  console.log("***********ACTUAL**********");
+  console.log(util.inspect(rubric, false, null, true /* enable colors */));
+  console.log("***********ACTUAL**********");
+  // console.log(rubric);
+  postRubricToCanvas(rubric, courseID);
   return rubric;
 }
 
@@ -131,14 +134,14 @@ function rowBuilder(
   }
 
   const criteriaRowWithPointAllocations = criteria.map((criterion) => {
-    criterion.points = totalPointsPerCriteria; // default, else multiply by weight
+    // criterion.points = totalPointsPerCriteria; // default, else multiply by weight
     const ratingsWithPoints = ratings.map((rating) => {
       rating.points = ((totalPointsPerCriteria * rating.weight) / 100).toFixed(
-        3
+        2
       );
       return rating;
     });
-    criterion.ratings = ratingsWithPoints;
+    criterion.ratings = arrayToObject(ratingsWithPoints);
     return criterion;
   });
 
@@ -165,72 +168,64 @@ if (goodSum) {
 }
 
 const test = {
-  rubric_association: {
-    association_type: "Course",
-    association_id: 529,
-  },
   rubric: {
-    title: "NEW TEST",
+    title: "RE TEST",
     criteria: {
       1: {
-        description: "Navigation & Navigation Bar",
-        long_description:
-          "The Nav bar allows me to navigate to the Index and New pages.",
-        points: 6.25,
-        criterion_use_range: false,
-        ratings: [
-          {
-            description: "Feature implemented",
-            long_description: "The features is present and works as intended.",
-            points: 6.25,
+        description: "Criterion 1",
+        weight: null,
+        ratings: {
+          1: {
+            description: "Full credit",
+            points: 1.0,
           },
-          {
-            description: "Feature in progress of being completed",
-            long_description:
-              "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application.",
-            points: 3.25,
-          },
-          {
-            description: "Feature Not Implemented",
-            long_description: "The feature cannot be found or used.",
+          2: {
+            description: "No credit",
             points: 0.0,
+            weight: null,
           },
-        ],
+        },
       },
       2: {
-        description: "Index Page",
+        description: "Full credit",
+        points: 1.0,
         long_description:
-          "I can see a list of income and expenditures with the date, the transaction name and the amount on the Index page.",
-        points: 6.25,
-        criterion_use_range: false,
-        ratings: [
-          {
+          "lots of words and words and words and words and works",
+        ratings: {
+          1: {
             description: "Feature implemented",
             long_description: "The features is present and works as intended.",
             points: 6.25,
           },
-          {
+          2: {
             description: "Feature in progress of being completed",
             long_description:
               "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application.",
             points: 3.25,
           },
-          {
+          3: {
             description: "Feature Not Implemented",
             long_description: "The feature cannot be found or used.",
             points: 0.0,
           },
-        ],
+        },
       },
     },
   },
+  rubric_association: {
+    association_type: "Assignment",
+    association_id: 529,
+  },
 };
-
-postRubricToCanvas(test, 23);
+console.log("***********EXPECTED**********");
+console.log(util.inspect(test, false, null, true /* enable colors */));
+console.log("***********EXPECTED**********");
+// console.log(test);
+// postRubricToCanvas(test, 23);
 
 function postRubricToCanvas(rubric, courseID) {
   // Make new rubric on Canvas
-  console.log(util.inspect(rubric, false, null, true /* enable colors */));
+  // console.log(util.inspect(rubric, false, null, true /* enable colors */));
   fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
     method: "POST",
     body: JSON.stringify(rubric),
