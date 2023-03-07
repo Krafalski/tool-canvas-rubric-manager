@@ -18,33 +18,33 @@ const projectPath = "skill-sharpening";
 // The name of the rubric that will appear in Canvas
 const rubricTitle = "Skill Sharpening Project ????";
 
-// All the components that should go into the particular rubric
-// const projectRubricComponents = await getRubricData(
-//   `./rubrics/projects/${projectPath}/rubric-components.yaml`
-// );
-
 // Each project will have features
 const projectFeatures = await getRubricData(
   `./rubrics/projects/${projectPath}/features.yaml`
 );
-// console.log(projectFeatures);
 
-// Each remaining project will have some combination of the following:
-// // Mastery, the first - coding
-// const fundamentalsOfCoding = await getRubricData(
-//   `./rubrics/standard/fundamentals-of-coding.yaml`
-// );
+// make an array of objects that have the above from the files.
 
-// // Mastery, the second - version control
-// const versionControlHistory = await getRubricData(
-//   `./rubrics/standard/version-control-history.yaml`
-// );
-
-// // Mastery, the second - version control
-const groupTest = await getRubricData(
-  `./rubrics/standard/group-one-on-one.yaml`
-);
-console.log(await groupTest);
+async function getMasteryRubrics({ additional }, startIndex) {
+  const additionalRubrics = [];
+  let huh;
+  for (let rubric of additional) {
+    const rubricData = await getRubricData(
+      `./rubrics/standard/${rubric.path}.yaml`
+    );
+    rubricData.weight = rubric.weight;
+    if (rubric.weight > 0) {
+      huh = rowBuilder(rubricData, startIndex);
+    }
+    additionalRubrics.push(huh);
+  }
+  const convertedAdditionalRubrics = arrayToObject(
+    additionalRubrics,
+    startIndex
+  );
+  // console.log(additionalRubrics);
+  return additionalRubrics;
+}
 
 // Checking for human error with weighing different components
 function checkSumComponents(rubricComponents, correctSum = 100) {
@@ -61,20 +61,6 @@ function checkSumComponents(rubricComponents, correctSum = 100) {
   }
 }
 
-function checkSumWeights(criteria, correctSum = 100) {
-  const sum = criteria.reduce((accumulator, criterion) => {
-    return criterion.weight + accumulator;
-  }, 0);
-  if (sum === correctSum) {
-    return true;
-  } else {
-    console.log(`Sum does not add up to ${correctSum}, it adds up to ${sum}`);
-    return false;
-  }
-}
-
-// get a value of true/false for
-const goodSum = checkSumComponents(projectRubricComponents);
 // top level function to create Canvas Rubric Object
 function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
   // This is the correct shape that Canvas is expecting
@@ -98,15 +84,23 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
 
   // rubric = rowBuilder(rubric, features);
   // TODO THIS 100 needs to come from the point allocations thing
-  const rows = rowBuilder(projectFeatures, 100);
-
+  console.log(projectFeatures.criteria);
+  const rows = rowBuilder(projectFeatures, projectFeatures["features-weight"]);
+  // for each mastery use rowBuilder
+  // tack on each new row to
+  const masteryRows = rowBuilder();
+  // add to rows, just return array rows
+  console.log("************");
+  // console.log(rubric);
+  console.log("************");
   // keep making more rows and pushing criteria with the other features and weights
-
-  // convert to object with number keys
-  rubric.rubric.criteria = arrayToObject(rows);
+  getMasteryRubrics(projectFeatures, rows.length),
+    // convert to object with number keys
+    (rubric.rubric.criteria = arrayToObject(rows));
+  // console.log(rubric.rubric.criteria);
   // this will be passed to the fetch request
   // console.log("***********ACTUAL**********");
-  console.log(util.inspect(rubric, false, null, true /* enable colors */));
+  // console.log(util.inspect(rubric, false, null, true /* enable colors */));
   // console.log("***********ACTUAL**********");
   // console.log(rubric);
 
@@ -140,7 +134,6 @@ function rowBuilder(
   } else {
     totalPointsPerCriteria = (totalPoints / criteria.length).toFixed(2);
   }
-
   const criteriaRowWithPointAllocations = criteria.map((criterion) => {
     // criterion.points = totalPointsPerCriteria; // default, else multiply by weight
     const ratingsWithPoints = ratings.map((rating) => {
@@ -152,28 +145,26 @@ function rowBuilder(
     criterion.ratings = arrayToObject(ratingsWithPoints);
     return criterion;
   });
-
   return criteriaRowWithPointAllocations;
 }
 
 // data from rowBuilder
 // second to last step before sending post request to Canvas
-function arrayToObject(arrayOfRowObjects) {
+function arrayToObject(arrayOfRowObjects, start = 1) {
   const criteriaObj = {};
-  for (let i = 1; i <= arrayOfRowObjects.length; i++) {
+  for (let i = start; i < arrayOfRowObjects.length + start; i++) {
     criteriaObj[i] = arrayOfRowObjects[i - 1];
   }
-
   return criteriaObj;
   // Create a new key, starting at 1
   // puts inside description, long description, points, criterion use range, ratings
 }
 
-if (goodSum) {
-  const rubric = await assembleRubric(rubricTitle, projectFeatures);
-  // temp
-  // enter 100, but otherwise this value would come from the components thing
-}
+// if (goodSum) {
+const rubric = await assembleRubric(rubricTitle, projectFeatures);
+//   // temp
+//   // enter 100, but otherwise this value would come from the components thing
+// }
 
 const test = {
   rubric: {

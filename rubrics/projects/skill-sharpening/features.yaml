@@ -36,9 +36,8 @@ ratings:
     long_description: "The feature, does not exist or cannot be found or used."
     # must be decimal or else it will be null
     weight: 0.0
-additional-criteria:
-  - code-talk:
-    name: Code Talk
+additional:
+  - name: Code Talk
     path: code-talk
     weight: 50
   - name: Fundamentals of Coding
@@ -60,7 +59,7 @@ additional-criteria:
     path: group-presentation
     weight: 0
   - name: Group Work
-    path: code-work
+    path: group-work
     weight: 0
   - name: Interface Design
     path: interface-design
