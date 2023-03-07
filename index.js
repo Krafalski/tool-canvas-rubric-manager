@@ -16,7 +16,7 @@ const associationID = 529;
 // This should match the path location of the project rubric details inside this project
 const projectPath = "skill-sharpening";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Skill Sharpening Project ????";
+const rubricTitle = "Skill Sharpening Project !?!?!?!";
 
 // Each project will have features
 const projectFeatures = await getRubricData(
@@ -25,24 +25,19 @@ const projectFeatures = await getRubricData(
 
 // make an array of objects that have the above from the files.
 
-async function getMasteryRubrics({ additional }, startIndex) {
+async function getMasteryRubrics({ additional }) {
   const additionalRubrics = [];
-  let huh;
+  let row = {};
   for (let rubric of additional) {
     const rubricData = await getRubricData(
       `./rubrics/standard/${rubric.path}.yaml`
     );
     rubricData.weight = rubric.weight;
     if (rubric.weight > 0) {
-      huh = rowBuilder(rubricData, startIndex);
+      [row] = rowBuilder(rubricData);
     }
-    additionalRubrics.push(huh);
+    additionalRubrics.push(row);
   }
-  const convertedAdditionalRubrics = arrayToObject(
-    additionalRubrics,
-    startIndex
-  );
-  // console.log(additionalRubrics);
   return additionalRubrics;
 }
 
@@ -62,11 +57,14 @@ function checkSumComponents(rubricComponents, correctSum = 100) {
 }
 
 // top level function to create Canvas Rubric Object
-function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
+async function assembleRubric(
+  rubricName,
+  { "rubric-components": rubricComponents }
+) {
   // This is the correct shape that Canvas is expecting
   const rubric = {
     rubric_association: {
-      // must be course, do not edit
+      // must be Assignment to be accessible on Canvas, do not edit
       association_type: "Assignment",
       // comes from entry above
       association_id: associationID,
@@ -84,28 +82,26 @@ function assembleRubric(rubricName, { "rubric-components": rubricComponents }) {
 
   // rubric = rowBuilder(rubric, features);
   // TODO THIS 100 needs to come from the point allocations thing
-  console.log(projectFeatures.criteria);
+  // console.log(projectFeatures.criteria);
   const rows = rowBuilder(projectFeatures, projectFeatures["features-weight"]);
   // for each mastery use rowBuilder
   // tack on each new row to
-  const masteryRows = rowBuilder();
+  // const masteryRows = rowBuilder();
   // add to rows, just return array rows
-  console.log("************");
-  // console.log(rubric);
-  console.log("************");
+
   // keep making more rows and pushing criteria with the other features and weights
-  getMasteryRubrics(projectFeatures, rows.length),
-    // convert to object with number keys
-    (rubric.rubric.criteria = arrayToObject(rows));
+  const moreRows = await getMasteryRubrics(projectFeatures);
+  rows.push(...moreRows);
+  rubric.rubric.criteria = arrayToObject(rows);
   // console.log(rubric.rubric.criteria);
   // this will be passed to the fetch request
-  // console.log("***********ACTUAL**********");
-  // console.log(util.inspect(rubric, false, null, true /* enable colors */));
-  // console.log("***********ACTUAL**********");
+  console.log("***********ACTUAL**********");
+  console.log(util.inspect(rubric, false, null, true /* enable colors */));
+  console.log("***********ACTUAL**********");
   // console.log(rubric);
 
   // wrong place put this elsewhere
-  // postRubricToCanvas(rubric, courseID);
+  postRubricToCanvas(rubric, courseID);
   return rubric;
 }
 
@@ -134,18 +130,23 @@ function rowBuilder(
   } else {
     totalPointsPerCriteria = (totalPoints / criteria.length).toFixed(2);
   }
-  const criteriaRowWithPointAllocations = criteria.map((criterion) => {
-    // criterion.points = totalPointsPerCriteria; // default, else multiply by weight
+  const criteriaRowWithPointAllocations = criteria.map(
+    ratingsBuilder(totalPointsPerCriteria, ratings)
+  );
+  // console.log("*****************");
+  // console.log(criteriaRowWithPointAllocations);
+  return criteriaRowWithPointAllocations;
+}
+
+function ratingsBuilder(totalPointsPer, ratings) {
+  return function (criterion) {
     const ratingsWithPoints = ratings.map((rating) => {
-      rating.points = ((totalPointsPerCriteria * rating.weight) / 100).toFixed(
-        2
-      );
+      rating.points = ((totalPointsPer * rating.weight) / 100).toFixed(2);
       return rating;
     });
     criterion.ratings = arrayToObject(ratingsWithPoints);
     return criterion;
-  });
-  return criteriaRowWithPointAllocations;
+  };
 }
 
 // data from rowBuilder
