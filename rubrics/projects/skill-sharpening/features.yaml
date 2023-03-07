@@ -39,10 +39,10 @@ ratings:
 additional:
   - name: Code Talk
     path: code-talk
-    weight: 50
+    weight: 20
   - name: Fundamentals of Coding
     path: fundamentals-of-coding
-    weight: 50
+    weight: 30
   - name: Code Talk
     path: code-talk
     weight: 0

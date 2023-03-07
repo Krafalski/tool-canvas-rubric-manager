@@ -16,7 +16,7 @@ const associationID = 529;
 // This should match the path location of the project rubric details inside this project
 const projectPath = "skill-sharpening";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Skill Sharpening Project !?!?!?!";
+const rubricTitle = "Skill Sharpening Project";
 
 // Each project will have features
 const projectFeatures = await getRubricData(
@@ -34,15 +34,16 @@ async function getMasteryRubrics({ additional }) {
     );
     rubricData.weight = rubric.weight;
     if (rubric.weight > 0) {
-      [row] = rowBuilder(rubricData);
+      console.log(rubric.weight);
+      [row] = rowBuilder(rubricData, rubric.weight);
+      additionalRubrics.push(row);
     }
-    additionalRubrics.push(row);
   }
   return additionalRubrics;
 }
 
 // Checking for human error with weighing different components
-function checkSumComponents(rubricComponents, correctSum = 100) {
+function checkSumComponents(rubricComponents, title, correctSum = 100) {
   let rubricComponentsSections = Object.keys(projectRubricComponents);
 
   let sum = rubricComponentsSections.reduce((accumulator, currentKey) => {
@@ -57,10 +58,7 @@ function checkSumComponents(rubricComponents, correctSum = 100) {
 }
 
 // top level function to create Canvas Rubric Object
-async function assembleRubric(
-  rubricName,
-  { "rubric-components": rubricComponents }
-) {
+async function assembleRubric(title, featuresRubric) {
   // This is the correct shape that Canvas is expecting
   const rubric = {
     rubric_association: {
@@ -70,35 +68,24 @@ async function assembleRubric(
       association_id: associationID,
     },
     rubric: {
-      // comes from entry above
-      title: rubricTitle,
+      // comes from hard-coded entry above
+      title: title,
       // this is the object that will be filled from the entries and YAML data
       // criteria keys are integers that start at 1
       criteria: {},
     },
   };
-
   // All will have features, start there
-
-  // rubric = rowBuilder(rubric, features);
   // TODO THIS 100 needs to come from the point allocations thing
-  // console.log(projectFeatures.criteria);
-  const rows = rowBuilder(projectFeatures, projectFeatures["features-weight"]);
-  // for each mastery use rowBuilder
-  // tack on each new row to
-  // const masteryRows = rowBuilder();
-  // add to rows, just return array rows
-
-  // keep making more rows and pushing criteria with the other features and weights
-  const moreRows = await getMasteryRubrics(projectFeatures);
+  const rows = rowBuilder(featuresRubric, featuresRubric["features-weight"]);
+  // Add Mastery rows
+  const moreRows = await getMasteryRubrics(featuresRubric);
   rows.push(...moreRows);
   rubric.rubric.criteria = arrayToObject(rows);
-  // console.log(rubric.rubric.criteria);
   // this will be passed to the fetch request
   console.log("***********ACTUAL**********");
   console.log(util.inspect(rubric, false, null, true /* enable colors */));
   console.log("***********ACTUAL**********");
-  // console.log(rubric);
 
   // wrong place put this elsewhere
   postRubricToCanvas(rubric, courseID);
@@ -133,8 +120,6 @@ function rowBuilder(
   const criteriaRowWithPointAllocations = criteria.map(
     ratingsBuilder(totalPointsPerCriteria, ratings)
   );
-  // console.log("*****************");
-  // console.log(criteriaRowWithPointAllocations);
   return criteriaRowWithPointAllocations;
 }
 
@@ -149,16 +134,14 @@ function ratingsBuilder(totalPointsPer, ratings) {
   };
 }
 
-// data from rowBuilder
-// second to last step before sending post request to Canvas
+// Data from rowBuilder, need to convert arrays into an object with number keys
+// Run once with all the rows
 function arrayToObject(arrayOfRowObjects, start = 1) {
   const criteriaObj = {};
   for (let i = start; i < arrayOfRowObjects.length + start; i++) {
     criteriaObj[i] = arrayOfRowObjects[i - 1];
   }
   return criteriaObj;
-  // Create a new key, starting at 1
-  // puts inside description, long description, points, criterion use range, ratings
 }
 
 // if (goodSum) {
@@ -225,7 +208,6 @@ const test = {
 
 function postRubricToCanvas(rubric, courseID) {
   // Make new rubric on Canvas
-  // console.log(util.inspect(rubric, false, null, true /* enable colors */));
   fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
     method: "POST",
     body: JSON.stringify(rubric),
