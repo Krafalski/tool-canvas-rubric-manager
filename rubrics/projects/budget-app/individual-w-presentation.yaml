@@ -1,0 +1,312 @@
+rubric_association:
+  # must be "Assignment in order to see on Canvas"
+  association_type: "Assignment"
+  # must have a valid assignment id
+  # does not matter which assignment within a course
+  # it must have one
+  # it will not automatically associate with that assignment
+  "association_id": 529
+rubric:
+  title: "Budget App 100 points Individual with Presentation"
+  criteria:
+    ########### Features ###########
+    "1":
+      description: Navigation & Navigation Bar
+      # long_description: The Nav bar allows user to navigate to the Index and New pages.
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application."
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "2":
+      description: "Index Page"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "3":
+      description: "New Page"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "4":
+      description: "Show Page"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "5":
+      description: "Edit Page"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "6":
+      description: "Account Total"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    "7":
+      description: "Deployed Online"
+      ratings:
+        "1":
+          description: "Feature implemented"
+          # long_description: "The features is present and works as expected."
+          points: 7.14
+        "2":
+          description: "Feature in progress of being completed."
+          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+          points: 3.57
+        "3":
+          description: "Feature Not Implemented"
+          # long_description: "The feature, does not exist or cannot be found or used."
+          # must be decimal or else it will be null
+          points: 0.0
+    # "8":
+    #   description: "A second description"
+    #   ratings:
+    #     "1":
+    #       description: "Feature implemented"
+    #       long_description: "The features is present and works as expected."
+    #       points: 7.14
+    #     "2":
+    #       description: "Feature in progress of being completed."
+    #       long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+    #       points: 3.57
+    #     "3":
+    #       description: "Feature Not Implemented"
+    #       long_description: "The feature, does not exist or cannot be found or used."
+    #       # must be decimal or else it will be null
+    #       points: 0.0
+    # "9":
+    #   description: "A second description"
+    #   ratings:
+    #   "1":
+    #     description: "Feature implemented"
+    #     long_description: "The features is present and works as expected."
+    #     points: 7.14
+    #   "2":
+    #     description: "Feature in progress of being completed."
+    #     long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+    #     points: 3.57
+    #   "3":
+    #     description: "Feature Not Implemented"
+    #     long_description: "The feature, does not exist or cannot be found or used."
+    #     # must be decimal or else it will be null
+    #     points: 0.0
+    # "10":
+    #   description: "A second description"
+    #   ratings:
+    #     "1":
+    #       description: "Feature implemented"
+    #       long_description: "The features is present and works as expected."
+    #       points: 7.14
+    #     "2":
+    #       description: "Feature in progress of being completed."
+    #       long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
+    #       points: 3.57
+    #     "3":
+    #       description: "Feature Not Implemented"
+    #       long_description: "The feature, does not exist or cannot be found or used."
+    #       # must be decimal or else it will be null
+    #       points: 0.0
+    #####################################
+
+    ############## Fundamentals of Coding
+    "11":
+      description: "Fundamentals of Coding"
+      ratings:
+        "1":
+          description: "Exemplary"
+          # long_description: "Best practices throughout the app."
+          points: 7.5
+        "2":
+          description: "Proficient"
+          # long_description: "A mix of best practices and mostly good coding."
+          points: 5.625
+        "3":
+          description: "Developing"
+          # long_description: "Limited best practices, with some poor practices."
+          points: 3.25
+        "4":
+          description: "Novice"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 1.875
+        "5":
+          description: "No Effort"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 0.0
+
+    #####################################
+
+    ############## Version Control ######
+
+    "12":
+      description: "Version Control History"
+      # long_description: "longer description"
+      ratings:
+        "1":
+          description: "Exemplary"
+          # long_description: "Best practices throughout the app."
+          points: 7.5
+        "2":
+          description: "Proficient"
+          # long_description: "A mix of best practices and mostly good coding."
+          points: 5.625
+        "3":
+          description: "Developing"
+          # long_description: "Limited best practices, with some poor practices."
+          points: 3.25
+        "4":
+          description: "Novice"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 1.875
+        "5":
+          description: "No Effort"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 0.0
+    #####################################
+    ############## Interface Functionality
+
+    "13":
+      description: "Interface Functionality"
+      # long_description: "longer description"
+      ratings:
+        "1":
+          description: "Exemplary"
+          # long_description: "Best practices throughout the app."
+          points: 7.5
+        "2":
+          description: "Proficient"
+          # long_description: "A mix of best practices and mostly good coding."
+          points: 5.625
+        "3":
+          description: "Developing"
+          # long_description: "Limited best practices, with some poor practices."
+          points: 3.25
+        "4":
+          description: "Novice"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 1.875
+        "5":
+          description: "No Effort"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 0.0
+    #####################################
+
+    ############## Interface Design #####
+
+    "14":
+      description: "Interface Design"
+      # long_description: "longer description"
+      ratings:
+        "1":
+          description: "Exemplary"
+          # long_description: "Best practices throughout the app."
+          points: 7.5
+        "2":
+          description: "Proficient"
+          # long_description: "A mix of best practices and mostly good coding."
+          points: 5.625
+        "3":
+          description: "Developing"
+          # long_description: "Limited best practices, with some poor practices."
+          points: 3.25
+        "4":
+          description: "Novice"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 1.875
+        "5":
+          description: "No Effort"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 0.0
+    #####################################
+
+    ############## Interface Design #####
+
+    "15":
+      description: "Stretch Goals"
+      long_description: "longer description"
+      ratings:
+        "1":
+          description: "Exemplary"
+          # long_description: "Best practices throughout the app."
+          points: 10
+        "2":
+          description: "Proficient"
+          # long_description: "A mix of best practices and mostly good coding."
+          points: 7.5
+        "3":
+          description: "Developing"
+          # long_description: "Limited best practices, with some poor practices."
+          points: 5
+        "4":
+          description: "Novice"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 2.5
+        "5":
+          description: "No Effort"
+          # long_description: "Inconsistent code quality that is hard to understand."
+          points: 0.0
+#####################################

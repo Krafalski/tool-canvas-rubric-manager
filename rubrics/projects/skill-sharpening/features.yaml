@@ -1,0 +1,72 @@
+name: Skill Sharpening Project
+features-weight: 50
+criteria:
+  - description: "Functions"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+  - description: "Data Types"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+  - description: "Control Flow"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+  - description: "Arrays"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+  - description: "Loops"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+  - description: "Even More Loops"
+    long_description: ""
+    weight: null
+    criterion_use_range: false
+ratings:
+  - description: "Feature implemented"
+    long_description: "The features is present and works as expected."
+    weight: 100
+  - description: "Feature in progress of being completed."
+    long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application."
+    weight: 50
+  - description: "Feature Not Implemented"
+    long_description: "The feature, does not exist or cannot be found or used."
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Talk
+    path: code-talk
+    weight: 20
+  - name: Fundamentals of Coding
+    path: fundamentals-of-coding
+    weight: 30
+  - name: Code Talk
+    path: code-talk
+    weight: 0
+  - name: Version Control History
+    path: version-control-history
+    weight: 0
+  - name: One-on-One
+    path: one-on-one
+    weight: 0
+  - name: Group One-on-One
+    path: group-one-on-one
+    weight: 0
+  - name: Group Presentation
+    path: group-presentation
+    weight: 0
+  - name: Group Work
+    path: group-work
+    weight: 0
+  - name: Interface Design
+    path: interface-design
+    weight: 0
+  - name: Interface Functionality
+    path: interface-functionality
+    weight: 0
+  - name: Stretch Goals
+    path: stretch-goals
+    weight: 0
