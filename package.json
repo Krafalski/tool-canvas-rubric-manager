@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/pursuit-curriculum/tool-canvas-rubric-manager#readme",
   "dependencies": {
+    "chai": "^4.3.7",
     "dotenv": "^16.0.3",
     "js-yaml": "^4.1.0",
     "node-fetch": "^3.3.0"

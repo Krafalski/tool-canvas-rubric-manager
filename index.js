@@ -14,14 +14,16 @@ const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
 // This should match the path location of the project rubric details inside this project
-const projectPath = "skill-sharpening";
+const projectPath = "skill-sharpening-alt";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Skill Sharpening Project";
+const rubricTitle = "Skill Sharpening Alternate Grading Project";
 
 // Each project will have features
 const projectFeatures = await getRubricData(
   `./rubrics/projects/${projectPath}/features.yaml`
 );
+
+console.log(projectFeatures);
 
 // make an array of objects that have the above from the files.
 
