@@ -1,7 +1,8 @@
+/////////////////////////////////////////////////
+//    Dependencies & Application Configurations
+/////////////////////////////////////////////////
 import fetch from "node-fetch";
 import { config } from "dotenv";
-import getRubricData from "./rubric_object_maker.js";
-import temp from "./TEMP.json" assert { "type": "json" };
 config();
 const { BASE_URL } = process.env;
 const { CANVAS_AUTH_TOKEN } = process.env;
@@ -9,9 +10,15 @@ const { GITHUB_AUTH_TOKEN } = process.env;
 const courseID = 23;
 const associationID = 838;
 
-// const test = await getRubricData("./rubrics/features/budget-app/features.yaml");
-// console.log(test);
+/////////////////////////////////////////////////
+//    Working API Request
+/////////////////////////////////////////////////
 
+// Thank you to the hero who published this https://community.canvaslms.com/t5/Canvas-Question-Forum/Creating-a-rubric-using-REST-API/td-p/478191
+// Canvas will only respond with a status of 500 and not elaborate on further errors
+// Typically, it is because his object shape is off in some way
+// Extra fields are ok though
+// Carefully review this test case against the generated object to find where the mismatch is
 const test = {
   rubric: {
     title: "EXTRA FIELDS TEST",
@@ -62,6 +69,7 @@ const test = {
     association_id: 529,
   },
 };
+
 fetch(`${BASE_URL}/courses/${courseID}/rubrics`, {
   method: "POST",
   body: JSON.stringify(test),

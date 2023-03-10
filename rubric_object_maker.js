@@ -1,8 +1,17 @@
+/////////////////////////////////////////////////
+//    Dependencies & Application Configurations
+/////////////////////////////////////////////////
 import * as fs from "fs";
 import * as converter from "js-yaml";
-import { title } from "process";
-
-// Convert YAML files to JSON
+import util from "util";
+/////////////////////////////////////////////////
+//    Convert YAML files to JSON
+//    This function is a placeholder in case
+//    The decision to get data from a file on GitHub
+//    Will be used
+//    The complete one is in the tool-course-creator
+/////////////////////////////////////////////////
+// TO DO: Include the full functionality to get from GitHub
 function loadYAMLasJSON(file) {
   try {
     const data = converter.load(file, "utf8");
@@ -15,31 +24,20 @@ function loadYAMLasJSON(file) {
   }
 }
 
+///////////////////////////////////////////////////////
+//  Load the file data from this project and return it
+//////////////////////////////////////////////////////
+
 async function getRubricData(filePath) {
-  return converter.load(fs.readFileSync(filePath, "utf8"));
+  try {
+    const data = converter.load(fs.readFileSync(filePath, "utf8"));
+    // View data as JSON
+    // console.log(util.inspect([data, { depth: 5, color: true }]));
+    return data;
+  } catch (error) {
+    console.log(error);
+    return error;
+  }
 }
-
-async function compileRubricComponents() {
-  // go through the rubric components and make one bit thing.
-}
-
-// Always the same
-// Association type Assignment
-// association id the id number of the assignment
-// rubric title
-////////////////////////////////////
-// the things that change
-// rubric.criteria
-// object mastery = name mastery, ratings
-// points must be divided
-
-// object git stuff
-// mastery = name, mastery ratings
-// ratings will always be 100%, 75%, 50%, 0%
-// points must be divided
-
-// features
-// implemented, almost implemented, not implemented
-// 100%, 50%, 0%
 
 export default getRubricData;
