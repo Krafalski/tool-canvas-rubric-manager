@@ -1,208 +1,43 @@
 name: Skill Sharpening Project
-features-weight: 50
+features-weight: 100
 criteria:
-  - description: "Functions"
-    long_description: "Always True"
+  - description: "01 Numbers"
     weight: null
-  - description: "Functions"
-    long_description: "Greet"
+  - description: "02 Arithmetic Operators"
     weight: null
-  - description: "Functions"
-    long_description: "Add"
+  - description: "03 Strings"
     weight: null
-  - description: "Functions"
-    long_description: "Multiply"
+  - description: "04 Booleans"
     weight: null
-  - description: "Functions"
-    long_description: "Average"
+  - description: "05 Boolean Evaluations"
     weight: null
-  - description: "Functions"
-    long_description: "Average Three"
+  - description: "06 Control Flow"
     weight: null
-  - description: "Functions"
-    long_description: "Compare Types"
+  - description: "07 Control Flow Cont."
     weight: null
-  - description: "Functions"
-    long_description: "Flip Sign"
+  - description: "08 Array Basics"
     weight: null
-  - description: "Functions"
-    long_description: "Join Strings with Spaces"
+  - description: "09 Array Manipulation"
     weight: null
-  - description: "Functions"
-    long_description: "Get First and Last Character"
+  - description: "10 Loops and Numbers"
     weight: null
-
-  - description: "Data Types"
-    long_description: "Get Length of String"
+  - description: "11 Loops Searching"
     weight: null
-  - description: "Data Types"
-    long_description: "Convert to Number"
+  - description: "12 Loops Index"
     weight: null
-  - description: "Data Types"
-    long_description: "Convert to String"
+  - description: "13 Loops of All Kinds"
     weight: null
-  - description: "Data Types"
-    long_description: "Convert to Shouting Text"
+  - description: "14 Challenge"
     weight: null
-  - description: "Data Types"
-    long_description: "Convert to Whisper Text"
-    weight: null
-  - description: "Data Types"
-    long_description: "Check if Character is in String"
-    weight: null
-  - description: "Data Types"
-    long_description: "Is Even?"
-    weight: null
-  - description: "Data Types"
-    long_description: "Is Odd?"
-    weight: null
-  - description: "Data Types"
-    long_description: "is Truthy?"
-    weight: null
-  - description: "Data Types"
-    long_description: "is Falsy?"
-    weight: null
-
-  - description: "Control Flow"
-    long_description: "Is Equal?"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Find Larger"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Find Larger or Tie"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Positive, Negative, or Zero?"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Around the World Greeting"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Around the World Greeting with Switch"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Calculate Letter Grade"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Animal Counts"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Even or Odd"
-    weight: null
-  - description: "Control Flow"
-    long_description: "Even or Odd with Ternary Operator"
-    weight: null
-  - description: "Control Flow"
-    long_description: ""
-    weight: null
-
-  - description: "Arrays"
-    long_description: "Create Empty Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Create Array with Two Elements"
-    weight: null
-  - description: "Arrays"
-    long_description: "Get Array Length"
-    weight: null
-  - description: "Arrays"
-    long_description: "Get First Element of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Get Last Element of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Add Element to End of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Remove Element From End of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Add Element to Front of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Remove Element from Front of Array"
-    weight: null
-  - description: "Arrays"
-    long_description: "Get Middle Element"
-    weight: null
-
-  - description: "Loops"
-    long_description: "Range Sum"
-    weight: null
-  - description: "Loops"
-    long_description: "Range Odd"
-    weight: null
-  - description: "Loops"
-    long_description: "Range Every Other"
-    weight: null
-  - description: "Loops"
-    long_description: "Contains While Loop"
-    weight: null
-  - description: "Loops"
-    long_description: "Contains For Loop"
-    weight: null
-  - description: "Loops"
-    long_description: "Target Count"
-    weight: null
-  - description: "Loops"
-    long_description: "First Index Found"
-    weight: null
-  - description: "Loops"
-    long_description: "Last Index Found"
-    weight: null
-  - description: "Loops"
-    long_description: "Times Index"
-    weight: null
-  - description: "Loops"
-    long_description: "Cumulative Sum"
-    weight: null
-
-
-  - description: "Even More Loops"
-    long_description: "Should for Loop"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Shout While Loop"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Shout For Of Loop"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Sum Array"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Odd Array"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Even Array"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Find Smallest"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Find Largest"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Find Equal"
-    weight: null
-    - description: "Even More Loops"
-    long_description: "Remove Duplicates"
-    weight: null
-
 ratings:
-  - description: "Function implemented"
-    long_description: "The function passes all the tests."
+  - description: "Complete"
     weight: 100
-  - description: "Function in progress of being completed."
-    long_description: "The function passes some of the tests."
+  - description: "Partially complete"
     weight: 50
-  - description: "Function not implemented"
-    long_description: "The function passes none of the tests"
+  - description: "Incomplete"
     # must be decimal or else it will be null
     weight: 0.0
 additional:
   - name: Fundamentals of Coding
     path: fundamentals-of-coding
-    weight: 30
+    weight: 0
