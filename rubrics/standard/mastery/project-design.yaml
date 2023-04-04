@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 Project Design"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "The project is architected like a professional software development project. Files are thoughtfully segmented and there are clear program design choices that have been implemented throughout. The application has implemented original solutions that address the specific challenges of the features."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The project follows standard conventions for that type of project. Some original solutions relevant to the project have been implemented."
+    weight: 75
+  - description: "Developing"
+    long_description: "The project is largely aligned to standard conventions, although more could be done to split up long or multi-purpose files. The project is over-reliant on in-class examples and does not always address the functionality required for this application."
+    weight: 50
+  - description: "Novice"
+    long_description: "The project is either unaligned to standard conventions or is too reliant on difficult to read, verbose files."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

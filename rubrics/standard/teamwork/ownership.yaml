@@ -1,0 +1,20 @@
+criteria:
+  - description: "🤝 Body Language and Tone"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow took ownership of at least one part of the project (e.g., application design, a complicated feature), diplomatically shepherding it to completion in collaboration with their team. In addition to taking ownership of at least one part of the project, the Fellow supported their other team members with their tasks."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow took ownership of at least one part of the project (e.g., application design, a complicated feature), diplomatically shepherding it to completion in collaboration with their team."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow successfully contributed to the codebase but did not take ownership of at least one part of the project. Alternatively, they took over multiple components of the project, leaving other team members with few leadership opportunities."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow did not take on any ownership role in the group project. Alternatively, the Fellow acted as a blocker to the project's success."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

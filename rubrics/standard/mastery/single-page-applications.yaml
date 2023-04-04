@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 Single Page Applications"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "The application feels responsive to user input and combines more than one CRUD element in the same view without needing to refresh or redirect. API calls are seamless and happen in the background as needed. Extra care has been taken to provide a smooth and clear experience for the user, making the app feel more interactive and polished."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The application feels responsive to user input and combines more than one CRUD element in the same view without needing to refresh or redirect. API calls are seamless and happen in the background as needed."
+    weight: 75
+  - description: "Developing"
+    long_description: "The application is responsive to user input and combines more than one CRUD element into the same view. Some interactions may be confusing and require a refresh. Alternatively or additionally, API calls are noticeable and clunky."
+    weight: 50
+  - description: "Novice"
+    long_description: "The application is structured in such a way where the user must refresh the page to see changes. API calls are not well-controlled and may happen more frequently than needed."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

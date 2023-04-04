@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 RESTful Routing"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "The server uses proper CRUD RESTful route naming conventions, route methods, and status codes. Status codes and responses for errors also appropriately fit conventions and are nuanced depending on the type of error that occurs. The output of these servers is consistent and well-formatted for the data being returned and may even follow an industry guideline."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The server uses proper CRUD RESTful route naming conventions, route methods, and status codes. The output of these servers is consistent and well-formatted for the data being returned."
+    weight: 75
+  - description: "Developing"
+    long_description: "Most of the routes in the server use proper CRUD RESTful route naming conventions, route methods, and status codes. The output of these servers is relatively consistent and well-formatted for the data being returned. However, the application relies too heavily on in-class examples that do not solve the particular challenges of the application."
+    weight: 50
+  - description: "Novice"
+    long_description: "The server does not make use of proper CRUD RESTful route naming conventions, route methods, or status codes in general. The output of these servers is not consistent or well-formatted for the data being returned."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

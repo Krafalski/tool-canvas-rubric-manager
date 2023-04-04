@@ -1,0 +1,20 @@
+criteria:
+  - description: "🌟 Version Control History"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The project contains at least twice as many commits as there are days assigned to the project. Commit messages are descriptive and helpful. Each commit only addresses a single bug or feature."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The project contains at least twice as many commits as there are days assigned to the project. Commit messages are descriptive and helpful."
+    weight: 75
+  - description: "Developing"
+    long_description: "The project contains a few commits. Commit messages are somewhat descriptive and helpful."
+    weight: 50
+  - description: "Novice"
+    long_description: "The project contains very few commits. Commit messages are generally unhelpful or terse."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

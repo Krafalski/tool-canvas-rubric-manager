@@ -1,19 +1,19 @@
 criteria:
-  - description: "Stretch Goals"
-  # long_description: "Best practices"
-  # weight: 100
+  - description: "🚀 Stretch Goals"
+    criterion_use_range: true
+  # long_description: ""
 ratings:
   - description: "Exemplary"
-    long_description: "Best practices"
+    long_description: "One or more stretch goals implemented with a high level of polish and rigor."
     weight: 100
   - description: "Proficient"
-    long_description: "A mix of best practices and mostly good stuff."
+    long_description: "One stretch goal that is complete and well-implemented."
     weight: 75
   - description: "Developing"
-    long_description: "Limited best practices, with some poor practices."
+    long_description: "One or more stretch goals have been partially implemented."
     weight: 50
   - description: "Novice"
-    long_description: "Inconsistent quality that is hard to understand."
+    long_description: "A stretch goal has been attempted but it is noticeably incomplete."
     weight: 25
   - description: "Missing"
     long_description: null

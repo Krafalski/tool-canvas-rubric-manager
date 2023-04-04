@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 Interface Design"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "A user is able to interact with the application with no obvious errors or mistakes. Any errors that occur display a helpful user-facing message that is inline with the design of the application. The design of the application is above average and appears professional."
+    weight: 100
+  - description: "Proficient"
+    long_description: "A user is able to interact with the application with minimal to no obvious errors or mistakes. Any errors that occur display a user-facing message. The website looks well-made and intentional."
+    weight: 75
+  - description: "Developing"
+    long_description: "The large majority of the application works as expected but has some confusing interactions. The application is not full-styled and there are components that rely on default fonts, form styles that don't fit with the design of the rest of the application."
+    weight: 50
+  - description: "Novice"
+    long_description: "The application is largely unusable without guidance from the developer or the website has a poor design that needs visual improvement."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

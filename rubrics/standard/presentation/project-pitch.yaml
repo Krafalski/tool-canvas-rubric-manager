@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Project Pitch"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow presents a convincing project pitch that describes what problem the application solves, how it solves it, and how it is unique from other applications currently available."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow presents a convincing project pitch that describes what problem the application solves and how it solves it."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow presents a project pitch that describes what problem the application solves and how it solves it, although the reasoning seems like a stretch."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow is unable to present a convincing project pitch. Instead, the application comes across across as a coding exercise."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

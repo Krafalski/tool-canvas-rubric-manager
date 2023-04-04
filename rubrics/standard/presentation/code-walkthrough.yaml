@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Code Walkthrough"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow expertly walks through a piece of code chosen by the instructor, describing the problem the code solves and how it goes about solving that problem using technical and precise language."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow adeptly walks through a piece of code chosen by the instructor, describing the problem the code solves and how it goes about solving that problem."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow walks through a piece of code chosen by the instructor, describing the problem the code solves and how it goes about solving that problem with a few misunderstandings."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow struggles to walk through a piece of code chosen by the instructor, unable to answer questions about the purpose of the code or how it works."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

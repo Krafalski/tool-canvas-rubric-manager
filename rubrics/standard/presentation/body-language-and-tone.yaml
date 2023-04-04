@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Body Language and Tone"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow maintains a confident tone, faces the instructor, and makes good eye contact throughout presentation."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow maintains a confident tone, faces the instructor, and makes good eye contact for at least 80% of the presentation."
+    weight: 75
+  - description: "Developing"
+    long_description: "	The Fellow maintains a confident tone, faces the instructor, and makes good eye contact for less than half of the presentation."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow is self-critical (e.g., “Oh, that’s way beyond me”), seems defeated or distracted, or generally comes across as uncomfortable throughout the presentation."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Personal Pitch"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow presents an authentic, explanatory, and enthusiastic personal pitch that introduces themselves and their journey in less than 3 minutes and does so in a way that goes above and beyond."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow presents an authentic, explanatory, and enthusiastic personal pitch that introduces themselves and their journey in less than 3 minutes."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow presents a cogent and rehearsed personal pitch that introduces themselves and their journey in less than 3 minutes."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow struggles to provide their pitch due to its content, length, or manner."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

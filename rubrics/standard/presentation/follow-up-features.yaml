@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Follow-up Features"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow is able to provide and cogently explain one or two additional features or next steps they would take to improve upon the project, providing deep reasoning and thoughtful reflection on the project's progress and potential."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow adeptly walks through a piece of code chosen by the instructor, describing the problem the code solves and how it goes about solving that problem."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow is able to provide an additional feature or bug fix they would take to improve upon the project, however they do not tie it into the big picture or how it solves a problem."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow is unable to provide an additional feature for the project or provides only vague, generic, or previously suggested from the project prompt ideas."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

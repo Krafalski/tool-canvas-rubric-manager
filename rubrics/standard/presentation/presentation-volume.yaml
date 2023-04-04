@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Presentation Volume"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow's volume is too low or unclear for the instructor to hear and understand."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow's volume is sufficiently loud and clear through less than half of the presentation."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow's volume is sufficiently loud and clear through less than half of the presentation."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow's volume is too low or unclear for the instructor to hear and understand."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

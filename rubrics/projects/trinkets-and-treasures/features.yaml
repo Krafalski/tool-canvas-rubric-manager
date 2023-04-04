@@ -1,0 +1,51 @@
+name: Trinkets and Treasures
+features-weight: 70
+criteria:
+  - description: "✔️ getAllCustomerEmails()"
+    weight: null
+  - description: "✔️ getAllCustomerFullNames()"
+    weight: null
+  - description: "✔️ getCountOfAllCustomerTransactions()"
+    weight: null
+  - description: "✔️ getUniqueListOfAllCustomerStates()"
+    weight: null
+  - description: "✔️ getCountOfAllProductsPurchased()"
+    weight: null
+  - description: "✔️ getTotalRevenueOfAllProductsSold()"
+    weight: null
+  - description: "✔️ getUniqueListOfAllAssociateStoreLocations()"
+    weight: null
+  - description: "✔️ getMostExpensiveTreasureBox()"
+    weight: null
+  - description: "✔️ findCustomerById()"
+    weight: null
+  - description: "✔️ findCustomerByFullName()"
+    weight: null
+  - description: "✔️ findAssociateById()"
+    weight: null
+  - description: "✔️ findAllCustomersByState()"
+    weight: null
+  - description: "✔️ findAllCustomersHelpedByAssociate()"
+    weight: null
+  - description: "✔️ findAllCustomersWhoBoughtSpecificBox()"
+    weight: null
+  - description: "✔️ transformToAssociateByIdAndSaleTotal()"
+    weight: null
+  - description: "✔️ transformToAssociateByIdWithTransactionIds()"
+    weight: null
+  - description: "✔️ transformToAssociateByIdAndCustomerMiniProfile()"
+    weight: null
+  - description: "✔️ transformToProductByIdAndCustomerMiniProfile()"
+    weight: null
+ratings:
+  - description: "Complete"
+    weight: 100
+  - description: "Partially complete"
+    weight: 50
+  - description: "Incomplete"
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Quality
+    path: code-quality
+    weight: 30

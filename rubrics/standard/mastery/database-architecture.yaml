@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 Database Architecture"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "The schema developed by the Fellow follows best practices for table names, field names, field types, and key specification. Constraints have been included as part of the schema, to ensure data integrity."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The schema developed by the Fellow follows best practices for table names, field names, field types, and key specification. An appropriate number of tables have been created, which relate to each other as required. Constraints have been added but are sometimes too strict or inappropriate for the type of data required."
+    weight: 75
+  - description: "Developing"
+    long_description: "The schema developed by the Fellow mostly follows best practices for table names, field names, field types, and key specification. Some fields may use a non-optimal type or be poorly named. Little to no field constraints have been added where it would make sense."
+    weight: 50
+  - description: "Novice"
+    long_description: "The schema developed by the Fellow has several issues. Column names are inaccurate or uninformative. Poor choices have been made regarding data types for some fields."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

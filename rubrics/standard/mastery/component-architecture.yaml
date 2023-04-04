@@ -1,0 +1,19 @@
+criteria:
+  - description: "🌟 Component Architecture"
+  # long_description: ""
+ratings:
+  - description: "Exemplary"
+    long_description: "The project includes well-scoped components that only have one responsibility. Presentational components are clearly separated and well-defined. The application feels professional and positively complex."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The project includes well-scoped components that only have one or two responsibilities. Presentational components are used regularly and the application is relatively easy to follow. Components reflect the needs and challenges of this application have been implemented."
+    weight: 75
+  - description: "Developing"
+    long_description: "The project includes well-scoped components although they may have a few too many responsibilities. The application relies too heavily on in-class examples that do not solve the particular challenges of the application."
+    weight: 50
+  - description: "Novice"
+    long_description: "The project does not include well-scoped components. Components have too many responsibilities and overall the application is difficult to follow."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

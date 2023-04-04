@@ -34,9 +34,9 @@ const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
 // This should match the path location of the project rubric details inside this project
-const projectPath = "skill-sharpening";
+const projectPath = "budget-app";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Skill Sharpening Project";
+const rubricTitle = "Budgeting Application Project";
 
 ////////////////////////////////////////////////////
 //  Functionality
@@ -151,13 +151,7 @@ async function assembleRubric(title, featuresRubric) {
 // This function has too many things going on
 // It should be a top level function that calls other functions
 // That handle the various steps
-function rowBuilder(
-  { criteria, ratings },
-  totalPoints = 100,
-  criterionUsageRange = false
-) {
-  const criterionObject = {};
-
+function rowBuilder({ criteria, ratings }, totalPoints = 100) {
   // Determine criteria points
   // Assume all criteria in this group are weighed equally
   let totalPointsPerCriteria = 0;
@@ -187,6 +181,7 @@ function rowBuilder(
   const criteriaRowWithPointAllocations = criteria.map(
     ratingsBuilder(totalPointsPerCriteria, ratings)
   );
+
   return criteriaRowWithPointAllocations;
 }
 

@@ -1,268 +1,76 @@
-rubric_association:
-  # must be "Assignment in order to see on Canvas"
-  association_type: "Assignment"
-  # must have a valid assignment id
-  # does not matter which assignment within a course
-  # it must have one
-  # it will not automatically associate with that assignment
-  "association_id": 529
-rubric:
-  title: "Budget App Succinct Descriptions"
-  criteria:
-    ########### Features ###########
-    "1":
-      description: Navigation & Navigation Bar
-      # long_description: The Nav bar allows user to navigate to the Index and New pages.
-      ratings:
-        "1":
-          description: "Feature implemented"
-          # long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application."
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          # long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-    "2":
-      description: "Index Page"
-      ratings:
-        "1":
-          description: "Feature implemented"
-          # long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          # long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-      "3":
-        description: "New Page"
-        ratings:
-          "1":
-            description: "Feature implemented"
-            # long_description: "The features is present and works as expected."
-            points: 6.25
-          "2":
-            description: "Feature in progress of being completed."
-            # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-            points: 3.25
-          "3":
-            description: "Feature Not Implemented"
-            # long_description: "The feature, does not exist or cannot be found or used."
-            # must be decimal or else it will be null
-            points: 0.0
-    "4":
-      description: "Show Page"
-      ratings:
-        "1":
-          description: "Feature implemented"
-          # long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          # long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          # long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-    "5":
-      description: "Edit Page"
-      ratings:
-        "1":
-          description: "Feature implemented"
-          long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-    "6":
-      description: "Account Total"
-      ratings:
-        "1":
-          description: "Feature implemented"
-          long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-    "7":
-      description: "Deployed Online"
-      ratings:
-        "1":
-          description: "Feature implemented"
-          long_description: "The features is present and works as expected."
-          points: 6.25
-        "2":
-          description: "Feature in progress of being completed."
-          long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-          points: 3.25
-        "3":
-          description: "Feature Not Implemented"
-          long_description: "The feature, does not exist or cannot be found or used."
-          # must be decimal or else it will be null
-          points: 0.0
-    # "8":
-    #   description: "A second description"
-    #   ratings:
-    #     "1":
-    #       description: "Feature implemented"
-    #       long_description: "The features is present and works as expected."
-    #       points: 6.25
-    #     "2":
-    #       description: "Feature in progress of being completed."
-    #       long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-    #       points: 3.25
-    #     "3":
-    #       description: "Feature Not Implemented"
-    #       long_description: "The feature, does not exist or cannot be found or used."
-    #       # must be decimal or else it will be null
-    #       points: 0.0
-    # "9":
-    #   description: "A second description"
-    #   ratings:
-    #   "1":
-    #     description: "Feature implemented"
-    #     long_description: "The features is present and works as expected."
-    #     points: 6.25
-    #   "2":
-    #     description: "Feature in progress of being completed."
-    #     long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-    #     points: 3.25
-    #   "3":
-    #     description: "Feature Not Implemented"
-    #     long_description: "The feature, does not exist or cannot be found or used."
-    #     # must be decimal or else it will be null
-    #     points: 0.0
-    # "10":
-    #   description: "A second description"
-    #   ratings:
-    #     "1":
-    #       description: "Feature implemented"
-    #       long_description: "The features is present and works as expected."
-    #       points: 6.25
-    #     "2":
-    #       description: "Feature in progress of being completed."
-    #       long_description: "The feature is present, but does not work as intended. It is easy for a user to misuse the feature and possibly crash the application"
-    #       points: 3.25
-    #     "3":
-    #       description: "Feature Not Implemented"
-    #       long_description: "The feature, does not exist or cannot be found or used."
-    #       # must be decimal or else it will be null
-    #       points: 0.0
-    #####################################
-
-    ############## Fundamentals of Coding
-    "11":
-      description: "Fundamentals of Coding"
-      ratings:
-        "1":
-          description: "Exemplary"
-          long_description: "Best practices throughout the app."
-          points: 3
-        "2":
-          description: "Proficient"
-          long_description: "A mix of best practices and mostly good coding."
-          points: 2
-        "3":
-          description: "Developing"
-          long_description: "Limited best practices, with some poor practices."
-          points: 1
-        "4":
-          description: "Novice"
-          long_description: "Inconsistent code quality that is hard to understand."
-          points: 0
-
-    #####################################
-
-    ############## Version Control ######
-
-    "12":
-      description: "Version Control History"
-      # long_description: "longer description"
-      ratings:
-        "1":
-          description: "Exemplary"
-          long_description: "Commits per feature, well-described."
-          points: 3
-        "2":
-          description: "Proficient"
-          long_description: "Approximately two commits per day, well-described."
-          points: 2
-        "3":
-          description: "Developing"
-          long_description: "Approximately one commit per day, vaguely-described."
-          points: 1
-        "4":
-          description: "Novice"
-          long_description: "Less than one commit per day, poorly-described."
-          points: 0
-    #####################################
-    ############## Interface Functionality
-
-    "13":
-      description: "Interface Functionality"
-      # long_description: "longer description"
-      ratings:
-        "1":
-          description: "Exemplary"
-          long_description: "Intuitive to use, with appropriate error handling."
-          points: 3
-        "2":
-          description: "Proficient"
-          long_description: "Mostly easy to use, some error handling missing."
-          points: 2
-        "3":
-          description: "Developing"
-          long_description: "A determined user can find all the features, limited to no error handling."
-          points: 1
-        "4":
-          description: "Novice"
-          long_description: "User needs support from developer to find and use features, no error handling."
-          points: 0
-    #####################################
-
-    ############## Interface Design #####
-
-    "14":
-      description: "Interface Design"
-      # long_description: "longer description"
-      ratings:
-        "1":
-          description: "Exemplary"
-          long_description: "Complete, professional quality, polished, with memorable flourishes."
-          points: 3
-        "2":
-          description: "Proficient"
-          long_description: "Polished with sensible designs."
-          points: 2
-        "3":
-          description: "Developing"
-          long_description: "Some parts of the app are unstyled or behave strangely on resize."
-          points: 1
-        "4":
-          description: "Novice"
-          long_description: "Inconsistent or incomplete styling throughout the app."
-          points: 0
-#####################################
+name: ⚽️ Budgeting Application Project (for reference title comes from index.js file)
+features-weight: 70
+criteria:
+  - description: "✔️ GitHub Repositories for front and back ends"
+    weight: null
+  - description: "✔️ Front-end repository has a complete readme.md"
+    weight: null
+  - description: "✔️ Both repositories deployed to the web"
+    weight: null
+  - description: "✔️ Back-end: Compliant schema for transactions"
+    weight: null
+  - description: "✔️ Back-end: `New` resource"
+    weight: null
+  - description: "✔️ Back-end: `Index` resource"
+    weight: null
+  - description: "✔️ Back-end: `Show` resource"
+    weight: null
+  - description: "✔️ Back-end: `Update` resource"
+    weight: null
+  - description: "✔️ Back-end: `Delete` resource"
+    weight: null
+  - description: "✔️ Back-end: `Not Found` response"
+    weight: null
+  - description: "✔️ Back-end: RESTful conventions for naming and status codes"
+    weight: null
+  - description: "✔️ Front-end: Nav bar on all views "
+    weight: null
+  - description: "✔️ Front-end: `Index` view"
+    weight: null
+  - description: "✔️ Front-end: `Show` view"
+    weight: null
+  - description: "✔️ Front-end: `New` view"
+    weight: null
+  - description: "✔️ Front-end: Form inputs best practices"
+    weight: null
+  - description: "✔️ Front-end: Create new resource with appropriate redirect"
+    weight: null
+  - description: "✔️ Front-end: `Show` view has edit button navigates to pre-filled edit form that works"
+    weight: null
+  - description: "✔️ Front-end: `Show` view has functional delete button"
+    weight: null
+  - description: "✔️ Front-end: Bank account total with visual feedback based on amount"
+    weight: null
+ratings:
+  - description: "Complete"
+    weight: 100
+  - description: "Partially complete"
+    weight: 50
+  - description: "Incomplete"
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Quality
+    path: mastery/code-quality
+    weight: 2.86
+  - name: Version Control History
+    path: mastery/version-control-history
+    weight: 2.86
+  - name: Project Design
+    path: mastery/project-design
+    weight: 2.86
+  - name: Interface Design
+    path: mastery/interface-design
+    weight: 2.86
+  - name: Component Architecture
+    path: mastery/component-architecture
+    weight: 2.86
+  - name: Single Page Applications
+    path: mastery/single-page-applications
+    weight: 2.86
+  - name: RESTful Routing
+    path: mastery/restful-routing
+    weight: 2.86
+  - name: Stretch Goals
+    path: stretch-goals
+    weight: 10
