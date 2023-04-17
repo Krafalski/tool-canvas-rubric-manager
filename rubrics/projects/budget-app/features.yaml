@@ -2,44 +2,72 @@ name: ⚽️ Budgeting Application Project (for reference title comes from index
 features-weight: 70
 criteria:
   - description: "✔️ GitHub Repositories for front and back ends"
+    long_description: "Create a GitHub repository for both the front-end and the back-end applications and upload your code to it."
     weight: null
   - description: "✔️ Front-end repository has a complete readme.md"
+    long_description: "Your front-end repository should have a readme.md file with setup instructions for your application."
     weight: null
   - description: "✔️ Both repositories deployed to the web"
+    long_description: "Both the front-end and back-end applications should be successfully deployed to the web. Your readme should also include links to your back-end GitHub repository, both of your deployed URLs, and a link to the Trello board you used to manage your work."
     weight: null
   - description: "✔️ Back-end: Compliant schema for transactions"
+    long_description:
+      "To complete the back-end application, you will need to build a RESTful server that performs CRUD actions on a single resource.
+      Your server should incorporate at least one table that, at minimum, includes:
+      id - A unique number for each item
+      item_name- string - the name of the transaction (ie: income, savings, cat food, etc.)
+      amount -number - the amount of the transaction
+      date- string - the date should be a simple string. As a bonus activity, use the date object and date input field and format it to be human-readable
+      from - string - who this transaction was with (ie. employer, bank, pet store, grocery store, etc)
+      category - string - what category does this fall into (income, savings, pets, food, etc)"
     weight: null
   - description: "✔️ Back-end: `New` resource"
+    long_description: "A route exists to create new resources."
     weight: null
   - description: "✔️ Back-end: `Index` resource"
+    long_description: "A route exists to read all resources."
     weight: null
   - description: "✔️ Back-end: `Show` resource"
+    long_description: "A route exists to read a single resource."
     weight: null
   - description: "✔️ Back-end: `Update` resource"
+    long_description: "A route exists to update a single resource."
     weight: null
   - description: "✔️ Back-end: `Delete` resource"
+    long_description: "A route exists to delete a single resource."
     weight: null
   - description: "✔️ Back-end: `Not Found` response"
+    long_description: "An appropriate `Not Found` response is given when a route is requested that does not match the created routes."
     weight: null
-  - description: "✔️ Back-end: RESTful conventions for naming and status codes"
-    weight: null
-  - description: "✔️ Front-end: Nav bar on all views "
+  - description: "✔️ Front-end: Nav bar on all views"
+    long_description: "All pages should include the same navigation bar, which includes the name of the application and a button to create a new resource."
     weight: null
   - description: "✔️ Front-end: `Index` view"
+    long_description: "You should have an Index page that presents all of the resources in your database table."
     weight: null
   - description: "✔️ Front-end: `Show` view"
+    long_description: "After clicking on a single resource, you should be brought to a Show page which includes more detailed information about the specific resource."
     weight: null
   - description: "✔️ Front-end: `New` view"
+    long_description: "When the button in the navigation bar to create a new resource is clicked, you should be brought to a new page that includes a form to create a new resource."
     weight: null
   - description: "✔️ Front-end: Form inputs best practices"
+    long_description: "Forms should be properly labeled and the type of inputs should be properly set. For example, an input that requires a number should have type number, not text."
     weight: null
   - description: "✔️ Front-end: Create new resource with appropriate redirect"
+    long_description: "When a new resource form is submitted, the resource should be created in the 'database' and the user should be brought to that new resource's Show page."
     weight: null
   - description: "✔️ Front-end: `Show` view has edit button navigates to pre-filled edit form that works"
+    long_description: "On the resource's Show page, there should be a button to edit the current resource."
+    weight: null
+  - description: "✔️ Front-end: `Update` edit form can complete  edit functionality"
+    long_description: "When an edited resource form is submitted, the resource should be edited in the 'database' and the user should be brought to that new resource's Show page."
     weight: null
   - description: "✔️ Front-end: `Show` view has functional delete button"
+    long_description: "When an edited resource form is submitted, the resource should be edited in the 'database' and the user should be brought to that new resource's Show page."
     weight: null
   - description: "✔️ Front-end: Bank account total with visual feedback based on amount"
+    long_description: "Using the resource's data, perform a calculation that can be performed on the front-end application and displayed to the user on the Index page. For example, the bank account total should be visible. In addition to the total, the CSS should change based on the value - use a greenish color if the bank account total is above 100, use a yellowish color if the bank account total is between 0 and 100 and a reddish color if the bank account total is less than 0. You can change the background or text or both."
     weight: null
 ratings:
   - description: "Complete"

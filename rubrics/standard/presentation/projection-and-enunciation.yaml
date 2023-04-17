@@ -1,0 +1,20 @@
+criteria:
+  - description: "🎤 Presentation Volume"
+  # long_description: "Best practices"
+  # weight: 100
+ratings:
+  - description: "Exemplary"
+    long_description: "The Fellow sufficiently projects or enunciates throughout the entire presentation."
+    weight: 100
+  - description: "Proficient"
+    long_description: "The Fellow sufficiently projects or enunciates through at least 80% the presentation."
+    weight: 75
+  - description: "Developing"
+    long_description: "The Fellow sufficiently projects or enunciates through less than half of the presentation."
+    weight: 50
+  - description: "Novice"
+    long_description: "The Fellow does not project or enunciate well enough, making it difficult to hear and understand their speech."
+    weight: 25
+  - description: "Missing"
+    long_description: null
+    weight: 0

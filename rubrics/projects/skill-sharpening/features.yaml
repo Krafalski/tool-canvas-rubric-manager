@@ -39,5 +39,5 @@ ratings:
     weight: 0.0
 additional:
   - name: Fundamentals of Coding
-    path: fundamentals-of-coding
+    path: mastery/code-quality
     weight: 0

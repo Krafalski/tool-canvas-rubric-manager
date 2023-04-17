@@ -34,9 +34,9 @@ const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
 // This should match the path location of the project rubric details inside this project
-const projectPath = "budget-app";
+const projectPath = "dinosaur-museum";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "Budgeting Application Project";
+const rubricTitle = "📢 Dinosaur Museum Project Presentation";
 
 ////////////////////////////////////////////////////
 //  Functionality
@@ -47,7 +47,7 @@ const rubricTitle = "Budgeting Application Project";
 ///////////////////////////////////////////////////
 // Each project will have features that come from one file
 const projectFeatures = await getRubricData(
-  `./rubrics/projects/${projectPath}/features.yaml`
+  `./rubrics/projects/${projectPath}/presentation.yaml`
 );
 
 ////////////////////////////////////////////////////

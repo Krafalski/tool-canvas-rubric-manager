@@ -1,0 +1,107 @@
+name: ⚽️ Full-Stack Portfolio Project
+features-weight: 50
+criteria:
+  - description: "✔️ GitHub Repositories for front and back ends"
+    long_description: "Create a GitHub repository for both the front-end and the back-end applications and upload your code to it."
+    weight: null
+  - description: "✔️ Front-end repository has a complete readme.md"
+    long_description: "Your front-end repository should have a readme.md file with setup instructions for your application."
+    weight: null
+  - description: "✔️ Both repositories deployed to the web"
+    long_description: "Both the front-end and back-end applications should be successfully deployed to the web. Your readme should also include links to your back-end GitHub repository, both of your deployed URLs, and a link to the Trello board you used to manage your work."
+    weight: null
+  - description: "✔️ Coherent Application Theme and Narrative"
+    long_description: "Your project should have a coherent theme and narrative."
+    weight: null
+  - description: "✔️ Back-end: Single Resource Table"
+    long_description: "A primary key
+      At least 7 total fields
+      At least 4 different data types are used among those fields"
+    weight: null
+  - description: "✔️ Back-end: Table constraints"
+    long_description: "Your table should have at least two constraints, which can include DEFAULT values."
+    weight: null
+  - description: "✔️ Back-end: `New` resource"
+    long_description: "A route exists to create new resources."
+    weight: null
+  - description: "✔️ Back-end: `Index` resource"
+    long_description: "A route exists to read all resources."
+    weight: null
+  - description: "✔️ Back-end: `Show` resource"
+    long_description: "A route exists to read a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Update` resource"
+    long_description: "A route exists to update a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Delete` resource"
+    long_description: "A route exists to delete a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Not Found` response"
+    long_description: "An appropriate `Not Found` response is given when a route is requested that does not match the created routes."
+    weight: null
+  - description: "✔️ Front-end: Nav bar on all views"
+    long_description: "All pages should include the same navigation bar, which includes the name of the application and a button to create a new resource."
+    weight: null
+  - description: "✔️ Front-end: `Index` view"
+    long_description: "You should have an Index page that presents all of the resources in your database table."
+    weight: null
+  - description: "✔️ Front-end: `Show` view"
+    long_description: "After clicking on a single resource, you should be brought to a Show page which includes more detailed information about the specific resource."
+    weight: null
+  - description: "✔️ Front-end: `New` view"
+    long_description: "When the button in the navigation bar to create a new resource is clicked, you should be brought to a new page that includes a form to create a new resource."
+    weight: null
+  - description: "✔️ Front-end: Form inputs best practices"
+    long_description: "Forms should be properly labeled and the type of inputs should be properly set. For example, an input that requires a number should have type number, not text."
+    weight: null
+  - description: "✔️ Front-end: Create new resource with appropriate redirect"
+    long_description: "When a new resource form is submitted, the resource should be created in the 'database' and the user should be brought to that new resource's Show page."
+    weight: null
+  - description: "✔️ Front-end: `Show` view has edit button navigates to pre-filled edit form that works"
+    long_description: "On the resource's Show page, there should be a button to edit the current resource."
+    weight: null
+  - description: "✔️ Front-end: `Update` edit form can complete  edit functionality"
+    long_description: "When an edited resource form is submitted, the resource should be edited in the 'database' and the user should be brought to that new resource's Show page."
+    weight: null
+  - description: "✔️ Front-end: `Show` view has functional delete button"
+    long_description: "When an edited resource form is submitted, the resource should be edited in the 'database' and the user should be brought to that new resource's Show page."
+    weight: null
+  - description: "✔️ Front-end: Additional functionality"
+    long_description: "Using the resource's data, perform a calculation or create a useful feature (sort, filter, infinite-scroll, image carousel) that can be performed on the front-end application and displayed to the user that has not been demonstrated in class. For example, if your app has a list of products, load the first 10 and when the user scrolls to the bottom the next ten are loaded. Your sort or filter feature may take more than one argument and/or include being able to sort in ascending or descending order."
+    weight: null
+ratings:
+  - description: "Complete"
+    weight: 100
+  - description: "Partially complete"
+    weight: 50
+  - description: "Incomplete"
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Quality
+    path: mastery/code-quality
+    weight: 2.5
+  - name: Version Control History
+    path: mastery/version-control-history
+    weight: 2.5
+  - name: Project Design
+    path: mastery/project-design
+    weight: 2.5
+  - name: Interface Design
+    path: mastery/interface-design
+    weight: 2.5
+  - name: Component Architecture
+    path: mastery/component-architecture
+    weight: 2.5
+  - name: Single Page Applications
+    path: mastery/single-page-applications
+    weight: 2.5
+  - name: RESTful Routing
+    path: mastery/restful-routing
+    weight: 2.5
+  - name: Database Architecture
+    path: mastery/database-architecture
+    weight: 2.5
+  - name: Stretch Goals
+    path: stretch-goals
+    weight: 10

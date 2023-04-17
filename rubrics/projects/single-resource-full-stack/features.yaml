@@ -1,19 +1,73 @@
-name: Dinosaur Museum
-features-weight: 70
+name: ⚽️ Single Resource Full Stack Project
+features-weight: 50
 criteria:
-  - description: "✔️ getLongestDinosaur()"
+  - description: "✔️ GitHub Repositories for front and back ends"
+    long_description: "Create a GitHub repository for both the front-end and the back-end applications and upload your code to it."
     weight: null
-  - description: "✔️ getDinosaurDescription()"
+  - description: "✔️ Front-end repository has a complete readme.md"
+    long_description: "Your front-end repository should have a readme.md file with setup instructions for your application."
     weight: null
-  - description: "✔️ getDinosaursAliveMya()"
+  - description: "✔️ Both repositories deployed to the web"
+    long_description: "Both the front-end and back-end applications should be successfully deployed to the web. Your readme should also include links to your back-end GitHub repository, both of your deployed URLs, and a link to the Trello board you used to manage your work."
     weight: null
-  - description: "✔️ getRoomByDinosaurName()"
+  - description: "✔️ Coherent Application Theme and Narrative"
+    long_description: "Your project should have a coherent theme and narrative."
     weight: null
-  - description: "✔️ getConnectedRoomNamesById()"
+  - description: "✔️ Back-end: Single Resource Table"
+    long_description: "A primary key
+      At least 7 total fields
+      At least 4 different data types are used among those fields"
     weight: null
-  - description: "✔️ calculateTicketPrice()"
+  - description: "✔️ Back-end: Table constraints"
+    long_description: "Your table should have at least two constraints, which can include DEFAULT values."
     weight: null
-  - description: "✔️ purchaseTickets()"
+  - description: "✔️ Back-end: `New` resource"
+    long_description: "A route exists to create new resources."
+    weight: null
+  - description: "✔️ Back-end: `Index` resource"
+    long_description: "A route exists to read all resources."
+    weight: null
+  - description: "✔️ Back-end: `Show` resource"
+    long_description: "A route exists to read a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Update` resource"
+    long_description: "A route exists to update a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Delete` resource"
+    long_description: "A route exists to delete a single resource."
+    weight: null
+  - description: "✔️ Back-end: `Not Found` response"
+    long_description: "An appropriate `Not Found` response is given when a route is requested that does not match the created routes."
+    weight: null
+  - description: "✔️ Front-end: Nav bar on all views"
+    long_description: "All pages should include the same navigation bar, which includes the name of the application and a button to create a new resource."
+    weight: null
+  - description: "✔️ Front-end: `Index` view"
+    long_description: "You should have an Index page that presents all of the resources in your database table."
+    weight: null
+  - description: "✔️ Front-end: `Show` view"
+    long_description: "After clicking on a single resource, you should be brought to a Show page which includes more detailed information about the specific resource."
+    weight: null
+  - description: "✔️ Front-end: `New` view"
+    long_description: "When the button in the navigation bar to create a new resource is clicked, you should be brought to a new page that includes a form to create a new resource."
+    weight: null
+  - description: "✔️ Front-end: Form inputs best practices"
+    long_description: "Forms should be properly labeled and the type of inputs should be properly set. For example, an input that requires a number should have type number, not text."
+    weight: null
+  - description: "✔️ Front-end: Create new resource with appropriate redirect"
+    long_description: "When a new resource form is submitted, the resource should be created in the 'database' and the user should be brought to that new resource's Show page."
+    weight: null
+  - description: "✔️ Front-end: `Show` view has edit button navigates to pre-filled edit form that works"
+    long_description: "On the resource's Show page, there should be a button to edit the current resource."
+    weight: null
+  - description: "✔️ Front-end: `Update` edit form can complete  edit functionality"
+    long_description: "When an edited resource form is submitted, the resource should be edited in the 'database' and the user should be brought to that new resource's Show page."
+    weight: null
+  - description: "✔️ Front-end: `Show` view has functional delete button"
+    long_description: "On the resource's Show page, there should be a button to delete the current show page. When clicked, a message is displayed that asks the user if they are sure they want to delete the resource. If the user confirms, the resource is deleted and the user is brought to the Index page."
+    weight: null
+  - description: "✔️ Front-end: Additional functionality"
+    long_description: "Using the resource's data, perform a calculation that can be performed on the front-end application and displayed to the user. For example, if you are collecting nutritional information, you may develop an algorithm that determines whether or not the resource is healthy. If it is, a unique icon is shown alongside the resource"
     weight: null
 ratings:
   - description: "Complete"
@@ -26,28 +80,37 @@ ratings:
 additional:
   - name: Code Quality
     path: mastery/code-quality
-    weight: 10
+    weight: 2.5
   - name: Version Control History
     path: mastery/version-control-history
-    weight: 10
+    weight: 2.5
   - name: Project Design
     path: mastery/project-design
-    weight: 10
+    weight: 2.5
   - name: Interface Design
     path: mastery/interface-design
-    weight: 10
+    weight: 2.5
   - name: Component Architecture
     path: mastery/component-architecture
-    weight: 10
-  - name: Single Page Application
-    path: mastery/single-page-application
-    weight: 10
+    weight: 2.5
+  - name: Single Page Applications
+    path: mastery/single-page-applications
+    weight: 2.5
   - name: RESTful Routing
     path: mastery/restful-routing
-    weight: 10
+    weight: 2.5
   - name: Database Architecture
     path: mastery/database-architecture
-    weight: 10
+    weight: 2.5
+  - name: Teamwork - Contribution
+    path: teamwork/code-contribution
+    weight: 6.67
+  - name: Teamwork - Ownership
+    path: teamwork/ownership
+    weight: 6.67
+  - name: Teamwork - Dependability
+    path: teamwork/dependability
+    weight: 6.67
   - name: Stretch Goals
     path: stretch-goals
     weight: 10

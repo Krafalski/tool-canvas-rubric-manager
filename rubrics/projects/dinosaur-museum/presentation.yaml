@@ -4,19 +4,22 @@ criteria: []
 additional:
   - name: Personal Pitch
     path: presentation/personal-pitch
-    weight: 33.3
+    weight: 2.86
   - name: Project Pitch
     path: presentation/project-pitch
-    weight: 33.3
-  - name: Presentation Volume
-    path: presentation/presentation-volume
-    weight: 33.3
+    weight: 2.86
+  - name: Projection and Enunciation
+    path: presentation/projection-and-enunciation
+    weight: 2.86
   - name: Body Language and Tone
     path: presentation/body-language-and-tone
-    weight: 33.3
+    weight: 2.86
   - name: Code Walkthrough
     path: presentation/code-walkthrough
-    weight: 33.3
+    weight: 2.86
+  - name: Code Questions
+    path: presentation/code-questions
+    weight: 2.86
   - name: Follow-up Features
     path: presentation/follow-up-features
-    weight: 33.3
+    weight: 2.86
