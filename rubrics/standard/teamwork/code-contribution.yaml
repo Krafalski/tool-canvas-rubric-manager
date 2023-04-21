@@ -4,13 +4,13 @@ criteria:
   # weight: 100
 ratings:
   - description: "Exemplary"
-    long_description: "The Fellow contributed to the code meaningfully and equally. The Fellow produced code related to topics covered during the current module and previous modules."
+    long_description: "The Fellow contributed to the code meaningfully. The Fellow produced code related to topics covered during the current module and previous modules."
     weight: 100
   - description: "Proficient"
-    long_description: "The Fellow contributed to the code meaningfully and equally. The Fellow produced code related to topics covered during the current module."
+    long_description: "The Fellow contributed to the code meaningfully. The Fellow produced code related to topics covered during the current module."
     weight: 75
   - description: "Developing"
-    long_description: "The Fellow contributed to the code meaningfully and equally. However, the Fellow’s produced code did not relate to topics covered during the current module."
+    long_description: "The Fellow contributed to the code meaningfully. However, the Fellow’s produced code did not relate to topics covered during the current module."
     weight: 50
   - description: "Novice"
     long_description: "The Fellow did not contribute meaningfully to the code compared to their peers."

@@ -13,7 +13,7 @@ ratings:
     long_description: "The Fellow successfully contributed to the codebase but did not take ownership of at least one part of the project. Alternatively, they took over multiple components of the project, leaving other team members with few leadership opportunities."
     weight: 50
   - description: "Novice"
-    long_description: "The Fellow did not take on any ownership role in the group project. Alternatively, the Fellow acted as a blocker to the project's success."
+    long_description: "The Fellow did not take on any ownership role in the group project. Alternatively, the Fellow hindered the project's success by, for example, lacking professionalism during meetings or planning sessions."
     weight: 25
   - description: "Missing"
     long_description: null

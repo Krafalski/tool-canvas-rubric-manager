@@ -10,7 +10,7 @@ ratings:
     long_description: "The Fellow arrived on time for group meetings and delivered their work when they said they would. If a deadline needed to be adjusted, the Fellow communicated the adjustment in advance to the entire group."
     weight: 75
   - description: "Developing"
-    long_description: "The Fellow arrived close to on time for group meetings and delivered their work when they said they would. If a deadline needed to be adjusted, the Fellow communicated the adjustment, although it may have been after the fact."
+    long_description: "The Fellow arrived on time for group meetings and delivered their work when they said they would. If a deadline needed to be adjusted, the Fellow communicated the adjustment, although it may have been after the fact."
     weight: 50
   - description: "Novice"
     long_description: "The Fellow unexpectedly missed meetings or did not deliver their work on time. The Fellow did not communicate when they would not be available or changed deadlines."

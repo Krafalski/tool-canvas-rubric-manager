@@ -102,15 +102,6 @@ additional:
   - name: Database Architecture
     path: mastery/database-architecture
     weight: 2.5
-  - name: Teamwork - Contribution
-    path: teamwork/code-contribution
-    weight: 6.67
-  - name: Teamwork - Ownership
-    path: teamwork/ownership
-    weight: 6.67
-  - name: Teamwork - Dependability
-    path: teamwork/dependability
-    weight: 6.67
   - name: Stretch Goals
     path: stretch-goals
     weight: 10
