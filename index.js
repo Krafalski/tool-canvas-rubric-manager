@@ -34,11 +34,12 @@ const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
 // This should match the path location of the project rubric details inside this project
-const projectPath = "single-resource-full-stack";
+const projectPath = "front-end-portfolio";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "🎊 Single Resource Project Teamwork";
+const rubricTitle = "📢 Front-end Portfolio Presentation";
 
-const isPresentation = false;
+const isPresentation = true;
+const isTeamwork = false;
 let file = "features";
 
 ////////////////////////////////////////////////////
@@ -52,8 +53,12 @@ let file = "features";
 if (isPresentation) {
   file = "presentation";
 }
+
+if (isTeamwork) {
+  file = "teamwork";
+}
 const projectFeatures = await getRubricData(
-  `./rubrics/projects/${projectPath}/${"teamwork"}.yaml`
+  `./rubrics/projects/${projectPath}/${file}.yaml`
 );
 
 ////////////////////////////////////////////////////
