@@ -27,6 +27,12 @@ criteria:
     weight: null
   - description: "✔️ Error handling: no malformed data written to JSON file"
     weight: null
+  - description: "✔️ Unique id assigned to new items"
+    weight: null
+  - description: "✔️ Cart functionality: Add items to cart and see total price and amount of each item."
+    weight: null
+  - description: "✔️ Cart functionality: cancel functionality that empties the cart."
+    weight: null
 ratings:
   - description: "Complete"
     weight: 100
