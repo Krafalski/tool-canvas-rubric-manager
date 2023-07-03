@@ -1,0 +1,13 @@
+name: 🎊 Single Resource Teamwork
+features-weight: 0
+criteria: []
+additional:
+  - name: Teamwork - Ownership
+    path: teamwork/ownership
+    weight: 6.67
+  - name: Teamwork - Dependability
+    path: teamwork/dependability
+    weight: 6.67
+  - name: Teamwork - Contribution
+    path: teamwork/code-contribution
+    weight: 6.67

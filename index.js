@@ -34,9 +34,9 @@ const courseID = 23;
 // The assignment ID (found in the URL on Canvas - must go to the assignment on Canvas to find it)
 const associationID = 529;
 // This should match the path location of the project rubric details inside this project
-const projectPath = "command-line-inventory-app";
+const projectPath = "application-development";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "⚽️ Command line Inventory App";
+const rubricTitle = "⚽️ Application Development Presentation";
 
 const isPresentation = false;
 const isTeamwork = false;

@@ -1,0 +1,79 @@
+name: ⚽️ Front-end Portfolio Project
+features-weight: 40
+criteria:
+  - description: "✔️ GitHub Repository"
+    long_description: "Create a GitHub repository and upload your code to it."
+    weight: null
+  - description: "✔️  Repository has a complete readme.md"
+    long_description: "Your repository should have a readme.md file with setup instructions for your application and links to an external site."
+    weight: null
+  - description: "✔️ Coherent Application Theme and Narrative"
+    long_description: "Your project should have a coherent theme and narrative."
+    weight: null
+  - description: "✔️ App deployed to the web"
+    long_description: "Your project should be deployed to the web. Include a URL to your deployed website in the readme.md file."
+    weight: null
+  - description: "✔️ Two connected HTML files"
+    long_description: "Your application must have at least two .html files that are connected."
+    weight: null
+  - description: "✔️ At least one CSS file"
+    long_description: "Your application must include one or more .css files that are linked to one or more pages."
+    weight: null
+  - description: "✔️ At least one JS file"
+    long_description: "Your application must include one or more .js files that are linked to one or more pages."
+    weight: null
+  - description: "✔️ Utilize CSS Grid"
+    long_description: "You must make use of CSS Grid to organize your content on at least one of your pages."
+    weight: null
+  - description: "✔️ Utilize :hover selector"
+    long_description: "You must use the :hover selector in at least one CSS rule."
+    weight: null
+  - description: "✔️ Utilize HTML Form"
+    long_description: "You must use an HTML form on at least one of your pages."
+    weight: null
+  - description: "✔️ Responsive Design"
+    long_description: "All of your pages must have some visual changes that occur when the screen is a different size."
+    weight: null
+  - description: "✔️ API call on page load"
+    long_description: "On page load, an external API request must be made. Upon receiving a successful response, something visual on the page should change."
+    weight: null
+  - description: "✔️ Appropriate form behavior"
+    long_description: "When a form is submitted on your page, JavaScript should prevent the default behavior of that form and some other effect should take place.
+."
+    weight: null
+  - description: "✔️ Form input error triggers DOM error message"
+    long_description: "There should be at least one way to incorrectly submit the form. When the form is incorrectly submitted, an error message should be added to the DOM for the user."
+    weight: null
+  - description: "✔️ API call on user interaction"
+    long_description: "Based on a button click or form submission, an external API request must be made. Upon receiving a successful response, something visual on the page should change."
+    weight: null
+ratings:
+  - description: "Complete"
+    weight: 100
+  - description: "Partially complete"
+    weight: 50
+  - description: "Incomplete"
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Quality
+    path: mastery/code-quality
+    weight: 2.5
+  - name: Version Control History
+    path: mastery/version-control-history
+    weight: 2.5
+  - name: Project Design
+    path: mastery/project-design
+    weight: 2.5
+  - name: Interface Design
+    path: mastery/interface-design
+    weight: 2.5
+  - name: Component Architecture
+    path: mastery/component-architecture
+    weight: 2.5
+  - name: Single Page Applications
+    path: mastery/single-page-applications
+    weight: 2.5
+  - name: Stretch Goals
+    path: stretch-goals
+    weight: 5

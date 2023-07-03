@@ -1,0 +1,69 @@
+name: ⚽️ Youtube Clone
+features-weight: 50
+criteria:
+  - description: "✔️ GitHub Repository"
+    long_description: "Create a GitHub repository for the front-end application and upload your code to it."
+    weight: null
+  - description: "✔️ Front-end repository has a complete readme.md"
+    long_description: "Your front-end repository should have a readme.md file with setup instructions for your application."
+    weight: null
+  - description: "✔️ App deployed to the web"
+    long_description: "Your front-end application should be successfully deployed to the web."
+    weight: null
+  - description: "✔️ Home page"
+    long_description: "A Home page should exist, which includes a search bar and prompts the user to search for videos on load."
+    weight: null
+  - description: "✔️ About page"
+    long_description: "An About page should exist, which should include information about who worked on the application and links to their GitHub profiles."
+    weight: null
+  - description: "✔️ Navigation Bar"
+    long_description: "A navbar should appear on every page that includes links to the Home page and the About page."
+    weight: null
+  - description: "✔️ Search bar"
+    long_description: "Upon using the Home page's search bar, the user should be presented with the first 8 videos that return from the YouTube API. A thumbnail from the video should be shown as well as the title of the video."
+    weight: null
+  - description: "✔️ Search bar reset"
+    long_description: "If a new search is performed on the Home page, the previous results should be cleared and new results should be shown."
+    weight: null
+  - description: "✔️ Search bar results"
+    long_description: "When a user clicks on a displayed video, they should be brought to a new page with a new URL specific to that video. This is the video's Show page."
+    weight: null
+  - description: "✔️ Show page view video"
+    long_description: "On the Show page, the user should be able to see a larger version of the video and be able to play it."
+    weight: null
+  - description: "✔️ Show page comments form"
+    long_description: "On the Show page, a form should exist with two fields: name and comment. When a user fills out the form and submits it, A comment should appear on the page."
+    weight: null
+  - description: "✔️ Blank field error message"
+    long_description: "A route exists to delete a single resource."
+    weight: null
+ratings:
+  - description: "Complete"
+    weight: 100
+  - description: "Partially complete"
+    weight: 50
+  - description: "Incomplete"
+    # must be decimal or else it will be null
+    weight: 0.0
+additional:
+  - name: Code Quality
+    path: mastery/code-quality
+    weight: 3.33
+  - name: Version Control History
+    path: mastery/version-control-history
+    weight: 3.33
+  - name: Project Design
+    path: mastery/project-design
+    weight: 3.33
+  - name: Interface Design
+    path: mastery/interface-design
+    weight: 3.33
+  - name: Component Architecture
+    path: mastery/component-architecture
+    weight: 3.33
+  - name: Single Page Applications
+    path: mastery/single-page-applications
+    weight: 3.33
+  - name: Stretch Goals
+    path: stretch-goals
+    weight: 10
