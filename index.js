@@ -36,7 +36,7 @@ const associationID = 529;
 // This should match the path location of the project rubric details inside this project
 const projectPath = "application-development";
 // The name of the rubric that will appear in Canvas
-const rubricTitle = "⚽️ Application Development Presentation";
+const rubricTitle = "⚽️ Application Development Project";
 
 const isPresentation = false;
 const isTeamwork = false;

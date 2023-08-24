@@ -1,51 +1,47 @@
-name: ⚽️ Front-end Portfolio Project
+name: ⚽️ Application Development Project
 features-weight: 40
 criteria:
-  - description: "✔️ GitHub Repository"
+  - description: "✔️ Create a GitHub repository & deploy app"
     long_description: "Create a GitHub repository and upload your code to it."
     weight: null
   - description: "✔️  Repository has a complete readme.md"
     long_description: "Your repository should have a readme.md file with setup instructions for your application and links to an external site."
     weight: null
-  - description: "✔️ Coherent Application Theme and Narrative"
-    long_description: "Your project should have a coherent theme and narrative."
+  - description: "✔️ Demonstration of collaborative coding and git/GitHub best practices"
+    long_description: "Your front-end repository should be built collaboratively. There should be commits from you and other developers on your team."
     weight: null
-  - description: "✔️ App deployed to the web"
-    long_description: "Your project should be deployed to the web. Include a URL to your deployed website in the readme.md file."
+  - description: "✔️ The application should have a coherent design and appear clean and easy to understand."
+    long_description: null
     weight: null
-  - description: "✔️ Two connected HTML files"
-    long_description: "Your application must have at least two .html files that are connected."
+  - description: "✔️ Group Norms"
+    long_description: "Group norms have been established with input from the entire group, which are recorded and accessible to everyone. Your project readme.md should include a document or link to these group norms."
     weight: null
-  - description: "✔️ At least one CSS file"
-    long_description: "Your application must include one or more .css files that are linked to one or more pages."
+  - description: "✔️ You have identified a well-defined problem that your application intends to solve."
+    long_description: null
     weight: null
-  - description: "✔️ At least one JS file"
-    long_description: "Your application must include one or more .js files that are linked to one or more pages."
+  - description: "✔️ Market research"
+    long_description: "You have described what types of users would make up your customer base, identifying key characteristics."
     weight: null
-  - description: "✔️ Utilize CSS Grid"
-    long_description: "You must make use of CSS Grid to organize your content on at least one of your pages."
+  - description: "✔️ Trello board"
+    long_description: "You have developed and used a Trello board, creating cards for each task and assigning those tasks to individual members of the team. Your Trello board should be linked in the readme.md file."
     weight: null
-  - description: "✔️ Utilize :hover selector"
-    long_description: "You must use the :hover selector in at least one CSS rule."
+  - description: "✔️ Wireframes"
+    long_description: "You have developed and used a Trello board, creating cards for each task and assigning those tasks to individual members of the team. Your Trello board should be linked in the readme.md file."
     weight: null
-  - description: "✔️ Utilize HTML Form"
-    long_description: "You must use an HTML form on at least one of your pages."
+  - description: "✔️ Minimum two views"
+    long_description: "The application includes at least two separate pages, each of which has its own route."
     weight: null
-  - description: "✔️ Responsive Design"
-    long_description: "All of your pages must have some visual changes that occur when the screen is a different size."
+  - description: "✔️ External API integration"
+    long_description: "The application leverages at least one external API, which is integral to the functionality of the application."
     weight: null
-  - description: "✔️ API call on page load"
-    long_description: "On page load, an external API request must be made. Upon receiving a successful response, something visual on the page should change."
+  - description: "✔️ Form submit"
+    long_description: "The application includes at least one form that can be submitted to change something in the application."
     weight: null
-  - description: "✔️ Appropriate form behavior"
-    long_description: "When a form is submitted on your page, JavaScript should prevent the default behavior of that form and some other effect should take place.
-."
+  - description: "✔️ Sort or filter"
+    long_description: "The application allows for sorting or filtering of some data via a user interface."
     weight: null
-  - description: "✔️ Form input error triggers DOM error message"
-    long_description: "There should be at least one way to incorrectly submit the form. When the form is incorrectly submitted, an error message should be added to the DOM for the user."
-    weight: null
-  - description: "✔️ API call on user interaction"
-    long_description: "Based on a button click or form submission, an external API request must be made. Upon receiving a successful response, something visual on the page should change."
+  - description: "✔️ Mobile-first design"
+    long_description: "The application is mobile-first and can be used from a phone as well as from a desktop."
     weight: null
 ratings:
   - description: "Complete"
